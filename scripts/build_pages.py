@@ -22,8 +22,10 @@ PERIODS = ("daily", "weekly", "monthly")
 PERIOD_META = {
     "daily": {"label": "日榜", "window": "近 24 小时"},
     "weekly": {"label": "周榜", "window": "近 7 天"},
-    "monthly": {"label": "月榜", "window": "近 30 天"},
+    "monthly": {"label": "月榜", "window": "本月"},
 }
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fetch_rank  # noqa: E402
 
 
 def load_json(path: Path, default):
@@ -47,7 +49,7 @@ def normalize_item(item: dict, period: str) -> dict:
         "stars": item.get("stars", 0),
         "forks": item.get("forks", 0),
         "periodStars": item.get("periodStars", 0),
-        "periodLabel": PERIOD_META[period]["window"] + "新增",
+        "periodLabel": item.get("periodLabel") or PERIOD_META[period]["window"] + "新增",
         "growthSource": item.get("growthSource", "unavailable"),
         "growthExact": bool(item.get("growthExact")),
         "createdAt": item.get("createdAt", ""),
@@ -81,14 +83,14 @@ def normalize_item(item: dict, period: str) -> dict:
     }
 
 
-def normalize_period(period: str) -> dict:
-    raw = load_json(DATA / f"{period}.json", {})
+def normalize_period(period: str, source: dict | None = None) -> dict:
+    raw = source if source is not None else load_json(DATA / f"{period}.json", {})
     items = raw.get("items", [])[:100]
     return {
-        "label": PERIOD_META[period]["label"],
-        "window": PERIOD_META[period]["window"],
+        "label": raw.get("label") or PERIOD_META[period]["label"],
+        "window": raw.get("window") or PERIOD_META[period]["window"],
         "updatedAt": raw.get("updatedAt", ""),
-        "source": "GitHub Trending 快照",
+        "source": raw.get("source", "GitHub Trending 快照"),
         "count": len(items),
         "tagCounts": raw.get("tagCounts", {}),
         "items": [normalize_item(item, period) for item in items],
@@ -98,10 +100,16 @@ def normalize_period(period: str) -> dict:
 def main() -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     meta = load_json(DATA / "meta.json", {})
+    monthly_archive: dict[str, Any] = {}
+    for key, board in fetch_rank.monthly_archive().items():
+        monthly_archive[key] = normalize_period("monthly", board)
+        monthly_archive[key]["archiveNote"] = board.get("archiveNote", "")
+        monthly_archive[key]["archiveMonth"] = key
     snapshot = {
         "generatedAt": meta.get("updatedAt", ""),
         "periods": {period: normalize_period(period) for period in PERIODS},
         "history": {},
+        "monthlyArchive": monthly_archive,
     }
 
     html = TEMPLATE.read_text()

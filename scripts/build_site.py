@@ -25,7 +25,7 @@ PERIODS = ("daily", "weekly", "monthly")
 PERIOD_META = {
     "daily": {"label": "日榜", "window": "近 24 小时"},
     "weekly": {"label": "周榜", "window": "近 7 天"},
-    "monthly": {"label": "月榜", "window": "近 30 天"},
+    "monthly": {"label": "月榜", "window": "本月"},
 }
 USER_AGENT = "StarPulse-site-builder/1.0"
 
@@ -209,7 +209,7 @@ def main() -> int:
         bundle = load_json(DATA / "history" / f"{day}.json", {})
         normalized: dict[str, Any] = {}
         for period in PERIODS:
-            # Weekly and monthly are rolling windows read live; only daily keeps a replayable archive.
+            # Weekly is a rolling window read live; only daily keeps a replayable archive.
             if period != "daily":
                 continue
             source = bundle.get("periods", {}).get(period, {})
@@ -219,11 +219,19 @@ def main() -> int:
         if normalized:
             history[day] = {"date": day, "updatedAt": bundle.get("updatedAt", ""), "periods": normalized}
 
+    # Monthly is a calendar month with its own per-month archive.
+    monthly_archive: dict[str, Any] = {}
+    for key, board in fetch_rank.monthly_archive().items():
+        monthly_archive[key] = normalize_period("monthly", board, translations, mark_uri, False, commit_cache)
+        monthly_archive[key]["archiveNote"] = board.get("archiveNote", "")
+        monthly_archive[key]["archiveMonth"] = key
+
     write_json(COMMIT_CACHE, commit_cache)
     snapshot = {
         "generatedAt": now_cn().isoformat(timespec="seconds"),
         "periods": periods,
         "history": history,
+        "monthlyArchive": monthly_archive,
     }
     write_json(DATA / "site-snapshot.json", snapshot)
 
@@ -247,6 +255,7 @@ def main() -> int:
     print(f"Wrote {OUTPUT} ({OUTPUT.stat().st_size:,} bytes)")
     print("counts", {period: periods[period]["count"] for period in PERIODS})
     print("history", {day: list(bundle["periods"]) for day, bundle in history.items()})
+    print("monthlyArchive", {key: bundle["count"] for key, bundle in monthly_archive.items()})
     return 0
 
 

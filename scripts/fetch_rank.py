@@ -28,8 +28,11 @@ CACHE_TTL_SECONDS = 55 * 60
 CN_TZ = timezone(timedelta(hours=8))
 PERIODS = ("daily", "weekly", "monthly")
 PERIOD_DAYS = {"daily": 1, "weekly": 7, "monthly": 30}
-PERIOD_LABEL = {"daily": "近 24 小时飙升榜", "weekly": "近 7 天飙升榜", "monthly": "近 30 天飙升榜"}
-PERIOD_STAR_LABEL = {"daily": "近 24 小时新增", "weekly": "近 7 天新增", "monthly": "近 30 天新增"}
+PERIOD_LABEL = {"daily": "近 24 小时飙升榜", "weekly": "近 7 天飙升榜", "monthly": "本月飙升榜"}
+PERIOD_STAR_LABEL = {"daily": "近 24 小时新增", "weekly": "近 7 天新增", "monthly": "本月新增"}
+# Monthly is a calendar month, not a rolling 30-day window. Daily and weekly
+# stay rolling windows. The baseline is the last snapshot before the 1st.
+MONTHLY_ARCHIVE_MONTHS = 3
 USER_AGENT = "StarPulse-rank-builder/1.0"
 
 LANGUAGE_COLORS = {
@@ -452,11 +455,24 @@ def previous_ranks(period: str) -> dict[str, int]:
     return {item["fullName"]: item["rank"] for item in period_data.get("items", []) if item.get("fullName")}
 
 
+def period_window(period: str, today: date | None = None) -> tuple[str, date]:
+    """Return (window_start_iso, baseline_target_date) for a period."""
+    current = today or now_cn().date()
+    if period == "monthly":
+        first = current.replace(day=1)
+        return first.isoformat(), first - timedelta(days=1)
+    start = current - timedelta(days=PERIOD_DAYS[period])
+    return start.isoformat(), start
+
+
 def build_period(period: str, pool: dict[str, dict[str, Any]], trending: list[dict[str, Any]], translations: dict[str, str]) -> dict[str, Any]:
-    window_days = PERIOD_DAYS[period]
-    window_start = (now_cn().date() - timedelta(days=window_days)).isoformat()
-    baseline = closest_snapshot(now_cn().date() - timedelta(days=window_days), period=period)
+    window_start, baseline_target = period_window(period)
+    baseline = closest_snapshot(baseline_target, period=period)
     previous = previous_ranks(period)
+    # GitHub Trending's own "stars this period" is a rolling 30-day figure for
+    # the monthly page. A calendar-month board must ignore it and use the
+    # month-start snapshot baseline instead.
+    trust_trending_growth = period != "monthly"
     merged: dict[str, dict[str, Any]] = {}
     for item in trending:
         merged[item["fullName"]] = dict(item)
@@ -469,7 +485,7 @@ def build_period(period: str, pool: dict[str, dict[str, Any]], trending: list[di
 
     for full_name, item in merged.items():
         base_stars = baseline.get(full_name)
-        if item.get("growthSource") == "trending" and item.get("periodStars", 0) > 0:
+        if trust_trending_growth and item.get("growthSource") == "trending" and item.get("periodStars", 0) > 0:
             pass
         elif base_stars is not None:
             item["periodStars"] = max(item["stars"] - base_stars, 0)
@@ -521,6 +537,83 @@ def tag_counts(items: list[dict[str, Any]]) -> dict[str, int]:
         for tag in item.get("categories", []):
             counts[tag] = counts.get(tag, 0) + 1
     return dict(sorted(counts.items(), key=lambda pair: (-pair[1], pair[0])))
+
+
+def _enrich_archive_item(item: dict[str, Any]) -> dict[str, Any]:
+    if not item.get("categories"):
+        item["categories"] = categories(item)
+        item["category"] = item["categories"][0]
+    if not item.get("functionTags"):
+        item["functionTags"] = function_tags(item)
+    if item.get("statuses") is None:
+        item["statuses"] = statuses(item, item.get("periodStars", 0))
+    if not item.get("summaryZh"):
+        item["summaryZh"] = item.get("description") or "暂无介绍"
+    return item
+
+
+def monthly_archive() -> dict[str, dict[str, Any]]:
+    """Build per-calendar-month boards, newest first.
+
+    Priority: current data/monthly.json (natural month) > archived natural
+    months > history snapshots (rolling 30 days, flagged in archiveNote).
+    """
+    result: dict[str, dict[str, Any]] = {}
+    today = now_cn().date()
+    current_key = today.strftime("%Y-%m")
+
+    def stamp(payload: dict[str, Any], key: str, note: str, window: str) -> dict[str, Any]:
+        out = dict(payload)
+        label = f"{int(key.split('-')[1])}月飙升榜"
+        out["label"] = label
+        out["periodLabel"] = label
+        out["window"] = window
+        out["archiveMonth"] = key
+        out["archiveNote"] = note
+        return out
+
+    for path in sorted((DATA / "history").glob("*.json")):
+        board = load_json(path, {}).get("periods", {}).get("monthly", {})
+        if not board.get("items"):
+            continue
+        key = path.stem[:7]
+        if key >= current_key:
+            continue
+        result[key] = stamp(
+            board, key,
+            f"该月采用 {path.stem} 的滚动 30 天快照存档，不是严格自然月榜单",
+            f"滚动 30 天 · {path.stem} 快照",
+        )
+
+    for path in sorted((DATA / "archive" / "monthly").glob("*.json")):
+        payload = load_json(path, {})
+        if not payload.get("items"):
+            continue
+        key = path.stem[:7]
+        if key >= current_key:
+            continue
+        start = (payload.get("rangeStart") or "")[:10]
+        end = (payload.get("rangeEnd") or "")[:10]
+        window = f"{start} 至 {end}" if start and end else f"{key} 自然月"
+        result[key] = stamp(payload, key, "自然月归档，按当月 1 日至月末新增统计", window)
+
+    current = load_json(DATA / "monthly.json", {})
+    if current.get("items"):
+        result[current_key] = stamp(
+            current, current_key,
+            "当月自然月榜，按本月 1 日起累计新增统计",
+            f"{current_key}-01 至 {today.isoformat()}",
+        )
+
+    ordered = dict(sorted(result.items(), reverse=True)[:MONTHLY_ARCHIVE_MONTHS])
+    for key, board in ordered.items():
+        label = f"{int(key.split('-')[1])}月新增"
+        items = [_enrich_archive_item(dict(item)) for item in board.get("items", [])[:100]]
+        for item in items:
+            item["periodLabel"] = label
+        board["items"] = items
+        board["count"] = len(items)
+    return ordered
 
 
 def cache_is_fresh(force: bool) -> bool:
