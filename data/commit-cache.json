@@ -1,0 +1,757 @@
+{
+  "trustno1-coder/VIctory-NVIDIA": {
+    "latestCommitAt": "2026-12-01T02:44:05Z",
+    "latestCommitMessage": "README: What this fork brings covers every release, fix and project c…",
+    "fetchedAt": "2026-12-01T11:41:17+08:00"
+  },
+  "morluto/rea": {
+    "latestCommitAt": "2026-12-01T03:29:05Z",
+    "latestCommitMessage": "test(cli): select export-web-scripts' capture file in the contract pa…",
+    "fetchedAt": "2026-12-01T11:41:35+08:00"
+  },
+  "mattpocock/skills": {
+    "latestCommitAt": "2026-11-30T22:42:01Z",
+    "latestCommitMessage": "implement: commit before calling code-review (#1478)",
+    "fetchedAt": "2026-12-01T11:40:41+08:00"
+  },
+  "pingdotgg/t3code": {
+    "latestCommitAt": "2026-12-01T03:31:30Z",
+    "latestCommitMessage": "fix(client-runtime): a failed opening route no longer ends the shell …",
+    "fetchedAt": "2026-12-01T11:40:19+08:00"
+  },
+  "stablyai/orca": {
+    "latestCommitAt": "2026-12-01T03:40:38Z",
+    "latestCommitMessage": "fix(renderer): avoid call stack overflow in remark line-break splitti…",
+    "fetchedAt": "2026-12-01T11:40:59+08:00"
+  },
+  "BaaRai/ARTEX": {
+    "latestCommitAt": "2026-12-01T03:27:42Z",
+    "latestCommitMessage": "Merge pull request #744 from BaaRai/fix/darwin-build-killswitch",
+    "fetchedAt": "2026-12-01T11:41:08+08:00"
+  },
+  "elementalsouls/Claude-BugHunter": {
+    "latestCommitAt": "2026-11-30T04:30:50Z",
+    "latestCommitMessage": "chore(assets): refresh star history chart",
+    "fetchedAt": "2026-12-01T11:40:17+08:00"
+  },
+  "Ebony-Vinyl/dsh-our-free-model": {
+    "latestCommitAt": "2026-11-30T08:01:56Z",
+    "latestCommitMessage": "Merge pull request #1026 from look-back-lysj/codex/ofm-c08-stage-2026…",
+    "fetchedAt": "2026-12-01T11:40:19+08:00"
+  },
+  "msitarzewski/agency-agents": {
+    "latestCommitAt": "2026-11-09T00:27:04Z",
+    "latestCommitMessage": "Merge pull request #1253 from msitarzewski/integ/content-batch8",
+    "fetchedAt": "2026-12-01T11:40:50+08:00"
+  },
+  "XiaoYouChR/Ghost-Downloader-3": {
+    "latestCommitAt": "2026-12-01T03:13:20Z",
+    "latestCommitMessage": "chore(deps): 升级 pyside6-fluent-widgets 至 v1.11.3.6 并刷新锁文件",
+    "fetchedAt": "2026-12-01T11:40:17+08:00"
+  },
+  "storytold/craft-anything": {
+    "latestCommitAt": "2026-11-30T21:54:48Z",
+    "latestCommitMessage": "Prepare Craft Anything 0.7.0 (#2546)",
+    "fetchedAt": "2026-12-01T11:41:04+08:00"
+  },
+  "DietrichGebert/ponytail": {
+    "latestCommitAt": "2026-11-22T02:31:58Z",
+    "latestCommitMessage": "fix(hooks): decode stdin across UTF-8 chunk boundaries (#1495)",
+    "fetchedAt": "2026-12-01T11:40:49+08:00"
+  },
+  "firecrawl/firecrawl": {
+    "latestCommitAt": "2026-11-30T23:53:06Z",
+    "latestCommitMessage": "fix(html): strip .modal-container and hidden dialogs under onlyMainCo…",
+    "fetchedAt": "2026-12-01T11:40:17+08:00"
+  },
+  "heygen-com/hyperframes": {
+    "latestCommitAt": "2026-12-01T01:24:49Z",
+    "latestCommitMessage": "perf(engine): size auto workers by the CPU a slow page uses (#9147)",
+    "fetchedAt": "2026-12-01T11:40:18+08:00"
+  },
+  "AttilaHuff/roblox-executor-x64": {
+    "latestCommitAt": "2026-11-30T05:39:56Z",
+    "latestCommitMessage": "Update Roblox documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:20+08:00"
+  },
+  "syscall879/nsp-box-emulator-x64": {
+    "latestCommitAt": "2026-11-30T04:04:05Z",
+    "latestCommitMessage": "Update NSP Box preview image",
+    "fetchedAt": "2026-11-30T22:05:30+08:00"
+  },
+  "chunkbuffer/gemma-3-local-ai-win64": {
+    "latestCommitAt": "2026-11-30T02:41:35Z",
+    "latestCommitMessage": "Update Gemma 3 documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:20+08:00"
+  },
+  "zhouxiaoka/autoclip": {
+    "latestCommitAt": "2026-12-01T02:37:01Z",
+    "latestCommitMessage": "feat(mcp,skills): turnkey Agent ecosystem (list_recordings, OBS gamin…",
+    "fetchedAt": "2026-12-01T11:40:17+08:00"
+  },
+  "mvanhorn/last30days-skill": {
+    "latestCommitAt": "2026-11-30T17:26:08Z",
+    "latestCommitMessage": "docs: disclose the plugin Stop hook and pin Techmeme upgrade hints (#…",
+    "fetchedAt": "2026-12-01T11:40:18+08:00"
+  },
+  "debpalash/VoiceStudio": {
+    "latestCommitAt": "2026-12-01T01:23:54Z",
+    "latestCommitMessage": "Merge pull request #4579 from debpalash/train/2026-12-01",
+    "fetchedAt": "2026-12-01T11:40:56+08:00"
+  },
+  "HKUDS/CLI-Anything": {
+    "latestCommitAt": "2026-09-22T02:01:28Z",
+    "latestCommitMessage": "Merge pull request #481 from HKUDS/chaohuang-ai-patch-6",
+    "fetchedAt": "2026-12-01T11:40:17+08:00"
+  },
+  "Nutlope/hallmark": {
+    "latestCommitAt": "2026-11-11T11:56:04Z",
+    "latestCommitMessage": "ci: run every test file in one step",
+    "fetchedAt": "2026-12-01T11:40:19+08:00"
+  },
+  "ersinkoc/phonebox": {
+    "latestCommitAt": "2026-11-30T22:40:22Z",
+    "latestCommitMessage": "Roadmap: the settings index (#967) shipped in #1001 (#1002)",
+    "fetchedAt": "2026-12-01T11:41:18+08:00"
+  },
+  "egretprairie62787/solana-bot-cli": {
+    "latestCommitAt": "2026-11-30T04:27:48Z",
+    "latestCommitMessage": "Update Solana documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:20+08:00"
+  },
+  "douglas3554/uniswap-v4-mev-bot": {
+    "latestCommitAt": "2026-11-30T04:20:59Z",
+    "latestCommitMessage": "Update Uniswap V4 MEV Bot documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:21+08:00"
+  },
+  "jingyaogong/minimind": {
+    "latestCommitAt": "2026-11-26T08:55:11Z",
+    "latestCommitMessage": "Merge pull request #960 from kustcl/fix/warmup-one-based-steps",
+    "fetchedAt": "2026-12-01T11:40:19+08:00"
+  },
+  "sparktart87/localsend-pro": {
+    "latestCommitAt": "2026-11-30T03:08:09Z",
+    "latestCommitMessage": "Update LocalSend documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:21+08:00"
+  },
+  "pbakaus/impeccable": {
+    "latestCommitAt": "2026-12-01T03:03:58Z",
+    "latestCommitMessage": "Merge pull request #1662 from pbakaus/cli/repo-key-was",
+    "fetchedAt": "2026-12-01T11:40:19+08:00"
+  },
+  "tantivyassembly/american-truck-simulator-companion-x64": {
+    "latestCommitAt": "2026-11-30T07:06:45Z",
+    "latestCommitMessage": "Update American Truck Simulator documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:21+08:00"
+  },
+  "statorwander4815/reaper-daw": {
+    "latestCommitAt": "2026-11-30T17:02:11Z",
+    "latestCommitMessage": "Fix Reaper DAW release portal links",
+    "fetchedAt": "2026-12-01T11:41:21+08:00"
+  },
+  "heydamir/unslop": {
+    "latestCommitAt": "2026-11-15T00:55:18Z",
+    "latestCommitMessage": "story-path tests resolve the temp folder first so they pass on macOS,…",
+    "fetchedAt": "2026-12-01T11:41:13+08:00"
+  },
+  "Leonxlnx/taste-skill": {
+    "latestCommitAt": "2026-11-26T23:58:09Z",
+    "latestCommitMessage": "Merge pull request #227 from Leonxlnx/cursor/brandpush-sponsor-readme…",
+    "fetchedAt": "2026-12-01T11:40:54+08:00"
+  },
+  "erkamyaman/rust-anything": {
+    "latestCommitAt": "2026-11-30T23:15:00Z",
+    "latestCommitMessage": "Add starwish.ing and omerrgoren to the sponsors",
+    "fetchedAt": "2026-12-01T11:41:14+08:00"
+  },
+  "cloudflare/security-audit-skill": {
+    "latestCommitAt": "2026-09-14T19:28:54Z",
+    "latestCommitMessage": "Clarify guidance and full audit modes",
+    "fetchedAt": "2026-12-01T11:40:19+08:00"
+  },
+  "Eynnzerr/TelemetryCleaner": {
+    "latestCommitAt": "2026-11-26T14:24:31Z",
+    "latestCommitMessage": "docs(readme): add Shizuku and Dhizuku repository links, downloads, an…",
+    "fetchedAt": "2026-12-01T11:41:17+08:00"
+  },
+  "JuneYaooo/rea-video": {
+    "latestCommitAt": "2026-11-30T02:22:31Z",
+    "latestCommitMessage": "Update WeChat group QR code",
+    "fetchedAt": "2026-12-01T11:41:11+08:00"
+  },
+  "gatehouse10/elite-dangerous-overlay-x64": {
+    "latestCommitAt": "2026-11-30T05:55:57Z",
+    "latestCommitMessage": "Update Elite Dangerous documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:21+08:00"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "latestCommitAt": "2026-12-01T02:10:48Z",
+    "latestCommitMessage": "Merge pull request #2313 from ccch1mneyyy/release/1.6.1",
+    "fetchedAt": "2026-12-01T11:41:08+08:00"
+  },
+  "Graysons504/liveportrait-webui": {
+    "latestCommitAt": "2026-11-29T23:49:32Z",
+    "latestCommitMessage": "Update LivePortrait documentation and release portal",
+    "fetchedAt": "2026-12-01T11:41:22+08:00"
+  },
+  "cathrynlavery/diagram-design": {
+    "latestCommitAt": "2026-12-01T00:50:40Z",
+    "latestCommitMessage": "chore(release): bump plugin manifests to 2.6.185",
+    "fetchedAt": "2026-12-01T11:40:17+08:00"
+  },
+  "deepseek-ai/deepseek-harness": {
+    "latestCommitAt": "2026-11-28T11:40:37Z",
+    "latestCommitMessage": "Merge pull request #9462 from deepseek-harness/worktree-release-dsh-0…",
+    "fetchedAt": "2026-12-01T11:40:47+08:00"
+  },
+  "mays69426/oobabooga-webui": {
+    "latestCommitAt": "2026-11-30T03:36:22Z",
+    "latestCommitMessage": "Update Oobabooga preview image",
+    "fetchedAt": "2026-12-01T11:41:22+08:00"
+  },
+  "google-labs-code/stitch-skills": {
+    "latestCommitAt": "2026-12-01T00:18:39Z",
+    "latestCommitMessage": "Merge pull request #124 from google-labs-code/feat/antigravity-market…",
+    "fetchedAt": "2026-12-01T11:40:18+08:00"
+  },
+  "Mata60/jupiter-trading-bot": {
+    "latestCommitAt": "2026-11-30T04:19:22Z",
+    "latestCommitMessage": "Update Jupiter documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:22+08:00"
+  },
+  "anthropics/skills": {
+    "latestCommitAt": "2026-11-16T14:22:47Z",
+    "latestCommitMessage": "Update docx, pptx and xlsx skills: zipfile unpack, zip -y, validate.p…",
+    "fetchedAt": "2026-12-01T11:40:19+08:00"
+  },
+  "owl663/minecraft-overlay-x64": {
+    "latestCommitAt": "2026-11-30T19:23:35Z",
+    "latestCommitMessage": "Update README.md",
+    "fetchedAt": "2026-12-01T11:41:22+08:00"
+  },
+  "affaan-m/ECC": {
+    "latestCommitAt": "2026-11-20T01:13:45Z",
+    "latestCommitMessage": "Merge pull request #4052 from affaan-m/repair/combined-postmerge-2026…",
+    "fetchedAt": "2026-12-01T11:40:43+08:00"
+  },
+  "Graphify-Labs/graphify": {
+    "latestCommitAt": "2026-11-30T16:49:57Z",
+    "latestCommitMessage": "chore(release): 0.9.124 — schema 60, 28 community PRs",
+    "fetchedAt": "2026-12-01T11:40:53+08:00"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "latestCommitAt": "2026-11-30T07:04:37Z",
+    "latestCommitMessage": "feat(cli): add MiniMax Code platform (--ai minimax) (#618)",
+    "fetchedAt": "2026-12-01T11:40:54+08:00"
+  },
+  "obsidianmd/obsidian-skills": {
+    "latestCommitAt": "2026-11-26T17:43:18Z",
+    "latestCommitMessage": "README: Link the Hermes Marketplace",
+    "fetchedAt": "2026-12-01T11:40:21+08:00"
+  },
+  "rickhayashi296/codex-executor-luau": {
+    "latestCommitAt": "2026-11-30T04:33:42Z",
+    "latestCommitMessage": "Update Codex Executor documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:22+08:00"
+  },
+  "catherinehosseini/trellis-3d-cuda": {
+    "latestCommitAt": "2026-11-30T03:43:14Z",
+    "latestCommitMessage": "Update TRELLIS 3D documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:22+08:00"
+  },
+  "toeverything/AFFiNE": {
+    "latestCommitAt": "2026-11-30T18:16:06Z",
+    "latestCommitMessage": "fix(mobile): recover native auth refresh after response loss (#15977)",
+    "fetchedAt": "2026-12-01T11:40:18+08:00"
+  },
+  "yetone/magpie": {
+    "latestCommitAt": "2026-12-01T03:26:42Z",
+    "latestCommitMessage": "gateway: a gateway key held to some models is told no group or Jev mo…",
+    "fetchedAt": "2026-12-01T11:40:19+08:00"
+  },
+  "amosblomqvist/learnharness": {
+    "latestCommitAt": "2026-11-30T15:29:39Z",
+    "latestCommitMessage": "Upgrade LearnHarness Pi libraries to 1.7.0 (#1027)",
+    "fetchedAt": "2026-12-01T11:41:18+08:00"
+  },
+  "n8n-io/nod": {
+    "latestCommitAt": "2026-11-30T22:51:55Z",
+    "latestCommitMessage": "fix(browser): judge closed tabs by the browser and re-mask a page tha…",
+    "fetchedAt": "2026-12-01T11:40:20+08:00"
+  },
+  "fuseairflow57/codex-executor": {
+    "latestCommitAt": "2026-11-30T06:59:57Z",
+    "latestCommitMessage": "Update Codex release distribution link",
+    "fetchedAt": "2026-12-01T11:41:22+08:00"
+  },
+  "kajisho5/ffmpeg-skill": {
+    "latestCommitAt": "2026-12-01T01:18:54Z",
+    "latestCommitMessage": "chore(release): bump version to 4.38.0 [skip ci]",
+    "fetchedAt": "2026-12-01T11:40:20+08:00"
+  },
+  "sienna247/binance-trading-bot-sniper": {
+    "latestCommitAt": "2026-11-30T04:24:54Z",
+    "latestCommitMessage": "Update Binance Trading Bot documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:23+08:00"
+  },
+  "sherlock-project/sherlock": {
+    "latestCommitAt": "2026-11-01T17:41:43Z",
+    "latestCommitMessage": "update banner layout",
+    "fetchedAt": "2026-12-01T11:40:20+08:00"
+  },
+  "hedgerowriverbed/rustdesk-pro": {
+    "latestCommitAt": "2026-11-30T03:13:56Z",
+    "latestCommitMessage": "Update RustDesk documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:23+08:00"
+  },
+  "mocasus/unprompted": {
+    "latestCommitAt": "2026-11-30T05:35:28Z",
+    "latestCommitMessage": "style(docs): restore minimalist /unprompted wordmark banner across li…",
+    "fetchedAt": "2026-12-01T11:41:22+08:00"
+  },
+  "cirquegilding2943/dont-splash-script-hub": {
+    "latestCommitAt": "2026-11-30T00:10:47Z",
+    "latestCommitMessage": "Update DONT SPLASH documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:23+08:00"
+  },
+  "marblekilnwork/metamask-sniper-bot": {
+    "latestCommitAt": "2026-11-30T04:27:45Z",
+    "latestCommitMessage": "Update MetaMask documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:23+08:00"
+  },
+  "mjmirza/app-store-compliance": {
+    "latestCommitAt": "2026-11-30T22:11:41Z",
+    "latestCommitMessage": "docs(plugin): add a privacy policy and support links for the director…",
+    "fetchedAt": "2026-12-01T11:40:18+08:00"
+  },
+  "havenicec/google-qr-sms-helper": {
+    "latestCommitAt": "2026-10-28T15:43:13Z",
+    "latestCommitMessage": "fix: support both Cloud Shell uplevelingstep and regular sign-in chal…",
+    "fetchedAt": "2026-12-01T11:41:16+08:00"
+  },
+  "addyosmani/agent-skills": {
+    "latestCommitAt": "2026-11-24T07:11:15Z",
+    "latestCommitMessage": "chore(release): bump plugin manifests to 0.6.18",
+    "fetchedAt": "2026-12-01T11:40:55+08:00"
+  },
+  "vellumkilnwork9432/net-snmp-portable": {
+    "latestCommitAt": "2026-11-30T03:26:35Z",
+    "latestCommitMessage": "Update net-snmp documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:23+08:00"
+  },
+  "RogelioVillanueva93/obsidian-utility": {
+    "latestCommitAt": "2026-11-30T03:07:23Z",
+    "latestCommitMessage": "Update Obsidian documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:23+08:00"
+  },
+  "forth288/code-blocks-session-manager": {
+    "latestCommitAt": "2026-11-30T03:08:44Z",
+    "latestCommitMessage": "Update Code::Blocks documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:23+08:00"
+  },
+  "4lwayz/portwatch-vi": {
+    "latestCommitAt": "2026-12-01T03:24:19Z",
+    "latestCommitMessage": "lab: scores 2026-12-01 03:24 UTC",
+    "fetchedAt": "2026-12-01T11:41:19+08:00"
+  },
+  "lemomo-ai/lemo-opuscar": {
+    "latestCommitAt": "2026-11-26T09:48:04Z",
+    "latestCommitMessage": "README thank-you cards: three to a row (thanks_cols in styleboard/art…",
+    "fetchedAt": "2026-12-01T11:41:09+08:00"
+  },
+  "lichencove/depth-incremental-script": {
+    "latestCommitAt": "2026-11-30T00:23:37Z",
+    "latestCommitMessage": "Update Depth Incremental documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:23+08:00"
+  },
+  "enameldrift/gpt-fdisk-setup": {
+    "latestCommitAt": "2026-11-30T03:17:35Z",
+    "latestCommitMessage": "Update GPT fdisk documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:23+08:00"
+  },
+  "elderrampart/automatic1111-local-ai": {
+    "latestCommitAt": "2026-11-30T03:29:40Z",
+    "latestCommitMessage": "Update Automatic1111 documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:24+08:00"
+  },
+  "gateway2385/7-zip-pro": {
+    "latestCommitAt": "2026-11-30T03:03:31Z",
+    "latestCommitMessage": "Update 7-Zip documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:23+08:00"
+  },
+  "merlindrawbridge/ability-wars-script-hub": {
+    "latestCommitAt": "2026-11-30T04:45:06Z",
+    "latestCommitMessage": "Update Ability Wars documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:24+08:00"
+  },
+  "lupes37511/pkg-config-lite-setup": {
+    "latestCommitAt": "2026-11-30T03:23:46Z",
+    "latestCommitMessage": "Update pkg-config-lite documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:23+08:00"
+  },
+  "lenagoddard18/qbittorrent-pro": {
+    "latestCommitAt": "2026-11-30T22:47:56Z",
+    "latestCommitMessage": "Fix documentation link",
+    "fetchedAt": "2026-12-01T11:41:23+08:00"
+  },
+  "kingcharleslzy-ai/dsh-purge": {
+    "latestCommitAt": "2026-11-30T14:20:30Z",
+    "latestCommitMessage": "Release 1.7.26: recover reasoning-only responses, NEXT exclusions, mi…",
+    "fetchedAt": "2026-12-01T11:41:14+08:00"
+  },
+  "awesome-selfhosted/awesome-selfhosted": {
+    "latestCommitAt": "2026-11-28T14:55:36Z",
+    "latestCommitMessage": "[bot] build markdown from awesome-selfhosted-data 143d9a2",
+    "fetchedAt": "2026-12-01T11:40:47+08:00"
+  },
+  "bytecodeocaml/info-zip-setup": {
+    "latestCommitAt": "2026-11-30T03:05:56Z",
+    "latestCommitMessage": "Update Info-ZIP documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:24+08:00"
+  },
+  "lrahimi24/applio-fp8": {
+    "latestCommitAt": "2026-11-30T03:43:09Z",
+    "latestCommitMessage": "Update Applio documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:25+08:00"
+  },
+  "PabloGriffin226/mini-war-script-hub": {
+    "latestCommitAt": "2026-11-30T00:53:03Z",
+    "latestCommitMessage": "Update Mini War documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:24+08:00"
+  },
+  "edgarsimmons73/stable-cascade-stage-c-webui": {
+    "latestCommitAt": "2026-11-30T03:50:15Z",
+    "latestCommitMessage": "Update Stable Cascade: stage c lite.safetensors documentation and con…",
+    "fetchedAt": "2026-11-30T22:05:48+08:00"
+  },
+  "HKUDS/DeepTutor": {
+    "latestCommitAt": "2026-11-28T18:01:15Z",
+    "latestCommitMessage": "ci(labeler): mirror requested reviewers into assignees on PRs",
+    "fetchedAt": "2026-12-01T11:40:22+08:00"
+  },
+  "google/elephant-goldfish-model": {
+    "latestCommitAt": "2026-12-01T02:19:00Z",
+    "latestCommitMessage": "Label pull requests awaiting affirmation (#517)",
+    "fetchedAt": "2026-12-01T11:41:08+08:00"
+  },
+  "naledilopez/clip-it-script": {
+    "latestCommitAt": "2026-11-30T00:30:25Z",
+    "latestCommitMessage": "Update Clip It documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:24+08:00"
+  },
+  "quillgauge65/runaways-script-hub": {
+    "latestCommitAt": "2026-11-30T00:55:23Z",
+    "latestCommitMessage": "Update RUNAWAYS documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:24+08:00"
+  },
+  "closure5573/facefusion-fp8": {
+    "latestCommitAt": "2026-11-30T19:23:32Z",
+    "latestCommitMessage": "Update README.md",
+    "fetchedAt": "2026-12-01T11:41:25+08:00"
+  },
+  "hawkwarder/meteora-sniper-bot-trading": {
+    "latestCommitAt": "2026-11-30T04:20:15Z",
+    "latestCommitMessage": "Update Meteora Sniper Bot documentation and configuration matrix",
+    "fetchedAt": "2026-12-01T11:41:25+08:00"
+  },
+  "anefzaoui/misterdownloadmanager": {
+    "latestCommitAt": "2026-12-01T01:23:24Z",
+    "latestCommitMessage": "CI: website-only changes never run the desktop builds (and a test tha…",
+    "fetchedAt": "2026-12-01T11:41:12+08:00"
+  },
+  "hugohe3/ppt-master": {
+    "latestCommitAt": "2026-11-30T11:55:01Z",
+    "latestCommitMessage": "chore(release): bump version to 6.10.1",
+    "fetchedAt": "2026-12-01T11:41:02+08:00"
+  },
+  "Travis4951/overwatch-cheat": {
+    "latestCommitAt": "2026-11-30T00:20:06Z",
+    "latestCommitMessage": "Update Overwatch documentation",
+    "fetchedAt": "2026-12-01T11:41:25+08:00"
+  },
+  "harry0703/MoneyPrinterTurbo": {
+    "latestCommitAt": "2026-12-01T01:19:32Z",
+    "latestCommitMessage": "fix(project): align local scenes with video frame boundaries",
+    "fetchedAt": "2026-12-01T11:40:54+08:00"
+  },
+  "tt-a1i/archify": {
+    "latestCommitAt": "2026-12-01T03:18:10Z",
+    "latestCommitMessage": "Merge pull request #1548 from tt-a1i/feat/contributor-card-dev-links-…",
+    "fetchedAt": "2026-12-01T11:40:56+08:00"
+  },
+  "KnifeLemon/Filee": {
+    "latestCommitAt": "2026-11-29T01:37:21Z",
+    "latestCommitMessage": "Merge pull request #1903 from KnifeLemon/feat/update-notice-choices",
+    "fetchedAt": "2026-12-01T11:41:08+08:00"
+  },
+  "milind-soni/OpenMausBot": {
+    "latestCommitAt": "2026-12-01T02:59:02Z",
+    "latestCommitMessage": "Merge pull request #8194 from milind-soni/release/v0.1.188",
+    "fetchedAt": "2026-12-01T11:40:20+08:00"
+  },
+  "alesha-pro/llm.asm": {
+    "latestCommitAt": "2026-11-30T22:36:07Z",
+    "latestCommitMessage": "Merge pull request #72 from Faizee-Asad/docs/phase1-huge-pages-tip",
+    "fetchedAt": "2026-12-01T11:41:18+08:00"
+  },
+  "Marvisak/VIctory": {
+    "latestCommitAt": "2026-11-25T23:27:42Z",
+    "latestCommitMessage": "update readme",
+    "fetchedAt": "2026-12-01T11:41:11+08:00"
+  },
+  "gary23w/f-ck_data_brokers": {
+    "latestCommitAt": "2026-11-30T23:27:39Z",
+    "latestCommitMessage": "\"send\" asks for the sending server of a provider it does not know",
+    "fetchedAt": "2026-12-01T11:41:19+08:00"
+  },
+  "ProjectLeonida/mandy": {
+    "latestCommitAt": "2026-12-01T03:22:07Z",
+    "latestCommitMessage": "Merge remote-tracking branch 'origin/main' into push/main-1130",
+    "fetchedAt": "2026-12-01T11:41:19+08:00"
+  },
+  "nexu-io/opengame": {
+    "latestCommitAt": "2026-12-01T03:34:35Z",
+    "latestCommitMessage": "feat(tracking): include 7-char app_commit in telemetry common propert…",
+    "fetchedAt": "2026-12-01T11:41:18+08:00"
+  },
+  "Reukix/Reloc": {
+    "latestCommitAt": "2026-11-30T07:40:53Z",
+    "latestCommitMessage": "docs: announce project discontinuation in READMEs",
+    "fetchedAt": "2026-12-01T11:41:18+08:00"
+  },
+  "fxceless/victory-fork": {
+    "latestCommitAt": "2026-11-28T13:25:44Z",
+    "latestCommitMessage": "The run-403 build with the water fixed: VIctory-NVIDIA 959dcaf, ray t…",
+    "fetchedAt": "2026-12-01T11:41:19+08:00"
+  },
+  "Panniantong/Agent-Reach": {
+    "latestCommitAt": "2026-11-24T12:25:15Z",
+    "latestCommitMessage": "Merge pull request #1024 from Panniantong/fix/security-report-1-6-1",
+    "fetchedAt": "2026-12-01T11:40:56+08:00"
+  },
+  "DeadInternetStudios/100x-engineer-skill": {
+    "latestCommitAt": "2026-11-30T22:24:54Z",
+    "latestCommitMessage": "Snyk: record the rescan, fix what two skills claimed (#29)",
+    "fetchedAt": "2026-12-01T11:41:21+08:00"
+  },
+  "Jakeschincariol/instagram-agent-skill": {
+    "latestCommitAt": "2026-09-13T14:10:29Z",
+    "latestCommitMessage": "Restore sentence capitals after a deleted opener",
+    "fetchedAt": "2026-12-01T11:40:20+08:00"
+  },
+  "D4Vinci/Scrapling": {
+    "latestCommitAt": "2026-11-30T17:38:29Z",
+    "latestCommitMessage": "docs: add new sponsor",
+    "fetchedAt": "2026-12-01T11:40:56+08:00"
+  },
+  "Leaf82770/windows-mica-backdrop-customizer": {
+    "latestCommitAt": "2026-11-27T15:24:57Z",
+    "latestCommitMessage": "Add contributing guide",
+    "fetchedAt": "2026-12-01T11:41:19+08:00"
+  },
+  "alibaba/open-code-review": {
+    "latestCommitAt": "2026-12-01T03:29:49Z",
+    "latestCommitMessage": "fix(viewer): show a live review as running instead of aborted (#1757)",
+    "fetchedAt": "2026-12-01T11:40:21+08:00"
+  },
+  "OpenMontageInc/OpenMontage": {
+    "latestCommitAt": "2026-11-16T06:55:20Z",
+    "latestCommitMessage": "docs: add updated OpenMontage Instagram link",
+    "fetchedAt": "2026-12-01T11:41:07+08:00"
+  },
+  "paperclipai/paperclip": {
+    "latestCommitAt": "2026-12-01T01:57:23Z",
+    "latestCommitMessage": "feat(issues): add issues.scope surface visibility foundation (#23329)",
+    "fetchedAt": "2026-12-01T11:41:10+08:00"
+  },
+  "quartzdev666/windows-pdf-editor": {
+    "latestCommitAt": "2026-11-27T15:09:15Z",
+    "latestCommitMessage": "Add pull request template",
+    "fetchedAt": "2026-12-01T11:41:19+08:00"
+  },
+  "Niko1221/Strata": {
+    "latestCommitAt": "2026-11-28T09:44:36Z",
+    "latestCommitMessage": "release prep 0.1.71: strata-inkling 0.1.70 -> 0.1.71 (the three versi…",
+    "fetchedAt": "2026-12-01T11:41:06+08:00"
+  },
+  "libracoder/kiri": {
+    "latestCommitAt": "2026-11-30T08:28:30Z",
+    "latestCommitMessage": "Builds: one build-history query at a time, with a time limit (#1060)",
+    "fetchedAt": "2026-12-01T11:41:12+08:00"
+  },
+  "meta/astryx": {
+    "latestCommitAt": "2026-12-01T03:21:06Z",
+    "latestCommitMessage": "fix(SideNavHeading): links and end content stay outside the menu's tr…",
+    "fetchedAt": "2026-12-01T11:40:22+08:00"
+  },
+  "hollow-445/windows-keyboard-manager": {
+    "latestCommitAt": "2026-11-27T15:16:25Z",
+    "latestCommitMessage": "Create SECURITY.md",
+    "fetchedAt": "2026-12-01T11:41:20+08:00"
+  },
+  "yt-dlp/yt-dlp": {
+    "latestCommitAt": "2026-12-01T02:33:53Z",
+    "latestCommitMessage": "[ci] Bump zizmorcore/zizmor-action v0.8.1 => v0.9.2 (#18098)",
+    "fetchedAt": "2026-12-01T11:40:48+08:00"
+  },
+  "AgriciDaniel/claude-seo": {
+    "latestCommitAt": "2026-12-01T02:24:55Z",
+    "latestCommitMessage": "docs(readme): re-record demo clips as animated WebP, resize posters (…",
+    "fetchedAt": "2026-12-01T11:40:20+08:00"
+  },
+  "codecrafters-io/build-your-own-x": {
+    "latestCommitAt": "2026-11-19T05:32:02Z",
+    "latestCommitMessage": "Merge pull request #2074 from iusztinpaul/add-coding-agent-from-scratch",
+    "fetchedAt": "2026-12-01T11:41:34+08:00"
+  },
+  "Quill400/windows-image-viewer": {
+    "latestCommitAt": "2026-11-27T15:37:07Z",
+    "latestCommitMessage": "Add Code of Conduct",
+    "fetchedAt": "2026-12-01T11:41:21+08:00"
+  },
+  "Lee-xeo/Claude-Cage": {
+    "latestCommitAt": "2026-12-01T03:31:35Z",
+    "latestCommitMessage": "Merge pull request #1261 from Lee-xeo/261201-Lee-xeo-update-qq-group",
+    "fetchedAt": "2026-12-01T11:41:14+08:00"
+  },
+  "ZigZagBoi1/ScarlettPort": {
+    "latestCommitAt": "2026-11-30T19:23:48Z",
+    "latestCommitMessage": "build(deps): bump actions/checkout from 4 to 7 (#878)",
+    "fetchedAt": "2026-12-01T11:41:20+08:00"
+  },
+  "mist-8659/windows-mouse-keyboard-sharing-kvm": {
+    "latestCommitAt": "2026-11-27T15:28:08Z",
+    "latestCommitMessage": "Create dependabot.yml",
+    "fetchedAt": "2026-12-01T11:41:20+08:00"
+  },
+  "GoogleChrome/modern-web-guidance-src": {
+    "latestCommitAt": "2026-11-30T21:16:45Z",
+    "latestCommitMessage": "docs(sanitize-untrusted-html): require html and body in custom Docume…",
+    "fetchedAt": "2026-12-01T11:40:21+08:00"
+  },
+  "riveran0226/windows-explorer-blur-mica": {
+    "latestCommitAt": "2026-11-27T15:22:41Z",
+    "latestCommitMessage": "Add prettier config",
+    "fetchedAt": "2026-12-01T11:41:20+08:00"
+  },
+  "Gathin23/cleanyourtv": {
+    "latestCommitAt": "2026-11-29T11:31:33Z",
+    "latestCommitMessage": "Round BK: fixes folded in on merge, tables and cards regenerated",
+    "fetchedAt": "2026-12-01T11:41:02+08:00"
+  },
+  "peak85-sketch/stardew-valley-mod-manager": {
+    "latestCommitAt": "2026-11-23T21:28:53Z",
+    "latestCommitMessage": "Add funding config",
+    "fetchedAt": "2026-12-01T11:41:21+08:00"
+  },
+  "janestreet/agent_skills": {
+    "latestCommitAt": "2026-11-30T15:10:45Z",
+    "latestCommitMessage": "Update CONTRIBUTING.md",
+    "fetchedAt": "2026-12-01T11:41:13+08:00"
+  },
+  "NousResearch/hermes-agent": {
+    "latestCommitAt": "2026-12-01T02:24:33Z",
+    "latestCommitMessage": "test(dashboard): drop the page-name test that read a TypeScript sourc…",
+    "fetchedAt": "2026-12-01T11:40:53+08:00"
+  },
+  "farion1231/cc-switch": {
+    "latestCommitAt": "2026-12-01T03:35:15Z",
+    "latestCommitMessage": "fix(proxy): preserve Codex session headers in aggregation (#10155)",
+    "fetchedAt": "2026-12-01T11:40:54+08:00"
+  },
+  "JuliusBrussee/caveman": {
+    "latestCommitAt": "2026-11-30T06:19:03Z",
+    "latestCommitMessage": "docs(readme): add warm Acknowledgments section crediting upstream ope…",
+    "fetchedAt": "2026-12-01T11:40:54+08:00"
+  },
+  "backnotprop/plannotator": {
+    "latestCommitAt": "2026-12-01T03:25:22Z",
+    "latestCommitMessage": "Merge pull request #4325 from backnotprop/fix/thread-foot-shadow",
+    "fetchedAt": "2026-12-01T11:40:23+08:00"
+  },
+  "flint63-code/gitdesk-windows": {
+    "latestCommitAt": "2026-11-27T15:14:45Z",
+    "latestCommitMessage": "Add prettier config",
+    "fetchedAt": "2026-12-01T11:41:20+08:00"
+  },
+  "cheaper-inference/OmniRoute": {
+    "latestCommitAt": "2026-11-30T17:45:40Z",
+    "latestCommitMessage": "Merge PR #21813: chore(release): r2-e train of 2 PRs for v3.8.55 (202…",
+    "fetchedAt": "2026-12-01T11:40:59+08:00"
+  },
+  "tangency-labs/solidcraft": {
+    "latestCommitAt": "2026-12-01T03:06:05Z",
+    "latestCommitMessage": "Merge #24209: Motion Study: add easing curves and step/t formula segm…",
+    "fetchedAt": "2026-12-01T11:41:11+08:00"
+  },
+  "thedotmack/claude-mem": {
+    "latestCommitAt": "2026-11-30T22:46:58Z",
+    "latestCommitMessage": "Add usage telemetry for Corpus, Messages, and the remaining features …",
+    "fetchedAt": "2026-12-01T11:40:20+08:00"
+  },
+  "ag-ui-protocol/ag-ui": {
+    "latestCommitAt": "2026-12-01T01:40:59Z",
+    "latestCommitMessage": "Merge pull request #3190 from rudycelekli/fix/langchain-integer-tool-…",
+    "fetchedAt": "2026-12-01T11:41:32+08:00"
+  },
+  "tradermonty/claude-trading-skills": {
+    "latestCommitAt": "2026-11-30T14:37:02Z",
+    "latestCommitMessage": "Merge pull request #937 from Max-Reisinger/fix/downtrend-find-downtre…",
+    "fetchedAt": "2026-12-01T11:40:32+08:00"
+  },
+  "openfilm/openfilm": {
+    "latestCommitAt": "2026-11-30T23:45:06Z",
+    "latestCommitMessage": "OpenFilm 0.5.2 (#554)",
+    "fetchedAt": "2026-12-01T11:41:16+08:00"
+  },
+  "vercel-labs/agent-browser": {
+    "latestCommitAt": "2026-11-30T17:53:44Z",
+    "latestCommitMessage": "fix(cdp): fail commands to crashed pages and to sessions under a deta…",
+    "fetchedAt": "2026-12-01T11:40:22+08:00"
+  },
+  "dream-num/univer": {
+    "latestCommitAt": "2026-12-01T03:30:25Z",
+    "latestCommitMessage": "chore: update dependencies (#8474)",
+    "fetchedAt": "2026-12-01T11:41:32+08:00"
+  },
+  "we-promise/sure": {
+    "latestCommitAt": "2026-11-30T15:15:00Z",
+    "latestCommitMessage": "Bump websocket-driver to 0.9.1 for GHSA-pf93-24xc-xgxc (#5958)",
+    "fetchedAt": "2026-12-01T11:40:47+08:00"
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+    "latestCommitAt": "2026-11-30T11:00:41Z",
+    "latestCommitMessage": "fix(telemetry): handle asynchronous stdin errors in WatchdogClient (#…",
+    "fetchedAt": "2026-12-01T11:41:31+08:00"
+  },
+  "obra/superpowers": {
+    "latestCommitAt": "2026-11-03T22:17:07Z",
+    "latestCommitMessage": "Release v7.0.2: brainstorming tuning, harness bootstrap fixes, SDD he…",
+    "fetchedAt": "2026-12-01T11:41:29+08:00"
+  },
+  "Tracer-Cloud/opensre": {
+    "latestCommitAt": "2026-11-30T17:56:34Z",
+    "latestCommitMessage": "fix(security): stage patched files without a world-writable mask; bum…",
+    "fetchedAt": "2026-12-01T11:40:19+08:00"
+  },
+  "cursor/plugins": {
+    "latestCommitAt": "2026-11-30T20:23:52Z",
+    "latestCommitMessage": "docs(pstack): tighten statechart skill prose (#1389)",
+    "fetchedAt": "2026-12-01T11:40:20+08:00"
+  },
+  "nginx/nginx": {
+    "latestCommitAt": "2026-11-27T15:22:14Z",
+    "latestCommitMessage": "QUIC: avoid updating connection address for a backup path",
+    "fetchedAt": "2026-12-01T11:40:21+08:00"
+  },
+  "openvinotoolkit/openvino": {
+    "latestCommitAt": "2026-11-30T21:08:47Z",
+    "latestCommitMessage": "Remove `ROOT` (GLOB fallback) parameter from cmake helpers (#39942)",
+    "fetchedAt": "2026-12-01T11:40:21+08:00"
+  },
+  "pookjw/HermesEnabler": {
+    "latestCommitAt": "2026-11-30T15:19:47Z",
+    "latestCommitMessage": "Add remaining watchOS 27.0 beta builds",
+    "fetchedAt": "2026-12-01T11:41:33+08:00"
+  }
+}

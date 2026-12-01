@@ -1,0 +1,58 @@
+{
+  "updatedAt": "2026-12-01T11:40:15+08:00",
+  "counts": {
+    "daily": 100,
+    "weekly": 100,
+    "monthly": 100
+  },
+  "generator": "scripts/fetch_rank.py",
+  "source": "https://github.com/trending",
+  "periods": [
+    "daily",
+    "weekly",
+    "monthly"
+  ],
+  "freshPeriods": [
+    "daily",
+    "weekly",
+    "monthly"
+  ],
+  "tagCounts": {
+    "daily": {
+      "AI/智能体": 75,
+      "Skills/MCP工具": 43,
+      "开发工具/CLI": 30,
+      "多媒体/视频": 17,
+      "其他": 13,
+      "前端/Web": 13,
+      "数据/数据库": 9,
+      "安全/审计": 8,
+      "部署/运维": 5,
+      "学术/研究": 3
+    },
+    "weekly": {
+      "AI/智能体": 69,
+      "Skills/MCP工具": 41,
+      "开发工具/CLI": 35,
+      "多媒体/视频": 18,
+      "其他": 14,
+      "前端/Web": 13,
+      "安全/审计": 8,
+      "数据/数据库": 7,
+      "部署/运维": 4,
+      "学术/研究": 3
+    },
+    "monthly": {
+      "AI/智能体": 51,
+      "其他": 28,
+      "开发工具/CLI": 28,
+      "Skills/MCP工具": 26,
+      "前端/Web": 16,
+      "多媒体/视频": 9,
+      "安全/审计": 6,
+      "数据/数据库": 5,
+      "学术/研究": 2,
+      "部署/运维": 2
+    }
+  }
+}

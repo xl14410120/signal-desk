@@ -1,0 +1,14 @@
+{
+  "name": "starpulse-github-rank-filter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GitHub daily, weekly, and monthly ranking filter with Skills/MCP view",
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "update": "python3 scripts/fetch_rank.py --force",
+    "update:trending": "python3 scripts/fetch_rank.py --force --skip-search --no-enrich",
+    "test": "python3 -m unittest discover -s scripts -p 'test_*.py' -v",
+    "snapshot": "python3 scripts/build_demo_snapshot.py",
+    "build": "python3 scripts/build_site.py"
+  }
+}

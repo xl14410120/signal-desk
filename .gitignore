@@ -1,0 +1,17 @@
+.DS_Store
+node_modules/
+polish/
+polish-log.md
+__pycache__/
+*.pyc
+
+# 构建产物：由 Actions 现场生成并作为 artifact 上传，不入库
+index.html
+data/site-snapshot.json
+data/refresh.log
+data/launchd.log
+data/launchd.err.log
+
+# 本地备份与设计草稿截图
+backup-before-refresh-20261201/
+design-demos/*.png
