@@ -454,7 +454,7 @@
       "sizeKb": 332895,
       "updatedAt": "2026-11-30",
       "summaryZh": "Star Ebony-Vinyl / dsh-our-free-model 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "htmlRefreshedAt": "2026-11-30T21:55:03+08:00",
       "rankDelta": 1,
       "presentPrevious": true,
@@ -726,7 +726,7 @@
         "生产可用"
       ],
       "summaryZh": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 14.8
     },
     {
@@ -2026,7 +2026,7 @@
         "生产可用"
       ],
       "summaryZh": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 14.5
     },
     {
@@ -2539,8 +2539,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-      "summaryIsTranslation": false,
+      "summaryZh": "不必整体改用 Rust，只重写拖慢速度的那 5%：先做性能分析，再用编码智能体移植热点函数，并验证行为一致。支持 Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#。",
+      "summaryIsTranslation": true,
       "growthPercent": 56.0
     },
     {
@@ -2659,7 +2659,7 @@
         "生产可用"
       ],
       "summaryZh": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 18.6
     },
     {
@@ -2994,7 +2994,7 @@
         "生产可用"
       ],
       "summaryZh": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 17.0
     },
     {
@@ -3098,7 +3098,7 @@
         "生产可用"
       ],
       "summaryZh": "暂无介绍",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -3663,8 +3663,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
-      "summaryIsTranslation": false,
+      "summaryZh": "为 NVIDIA RTX 调优的 Xbox Series 兼容层分支：支持 DLSS 超分辨率与帧生成，Series X 配置下原生 1440p，减少卡顿。需自备游戏本体。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4302,7 +4302,7 @@
         "生产可用"
       ],
       "summaryZh": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 19.6
     },
     {
@@ -4691,8 +4691,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
-      "summaryIsTranslation": false,
+      "summaryZh": "免费开源的 Windows 视频下载图形工具，基于 yt-dlp，支持 YouTube 及 1000 多个网站。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4755,8 +4755,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
-      "summaryIsTranslation": false,
+      "summaryZh": "免费开源的 Windows 笔记本风扇控制软件，支持自定义散热配置和温度管理。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4961,8 +4961,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
-      "summaryIsTranslation": false,
+      "summaryZh": "免费开源的 Windows 媒体播放器，支持 VLC 播放、视频流、字幕和画中画。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -5086,8 +5086,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
-      "summaryIsTranslation": false,
+      "summaryZh": "免费开源的 Windows 硬件监控工具，可查看 CPU、GPU、内存、SSD 温度、风扇转速和系统性能。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -5218,8 +5218,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
-      "summaryIsTranslation": false,
+      "summaryZh": "免费开源的 Windows AI 图像放大与照片降噪工具，基于 Vulkan GPU 加速和 ncnn 神经网络。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -5525,8 +5525,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "summaryIsTranslation": false,
+      "summaryZh": "面向 macOS、Windows 和 Linux 的本地媒体下载与管理工具，附带浏览器扩展和供 AI 助手使用的 MCP 服务器。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -5656,8 +5656,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
-      "summaryIsTranslation": false,
+      "summaryZh": "一套行为库，让智能体构建并驱动新一代用户界面。",
+      "summaryIsTranslation": true,
       "growthPercent": 19.4
     },
     {
@@ -5823,7 +5823,7 @@
         "media"
       ],
       "summaryZh": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "htmlRefreshError": "IncompleteRead(467808 bytes read)",
       "rankDelta": -8,
       "presentPrevious": true,
@@ -5893,7 +5893,7 @@
         "生产可用"
       ],
       "summaryZh": "Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 13.3
     },
     {
@@ -6002,8 +6002,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-      "summaryIsTranslation": false,
+      "summaryZh": "用 Rust 编写的高速可断点续传 Telegram 下载、上传与导出工具，提供命令行和全屏 TUI。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -6057,8 +6057,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-      "summaryIsTranslation": false,
+      "summaryZh": "PhotoCraft：用纯 Rust 从零编写的开源照片编辑器。",
+      "summaryIsTranslation": true,
       "growthPercent": 1.6
     },
     {
@@ -6201,8 +6201,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
-      "summaryIsTranslation": false,
+      "summaryZh": "广义黎曼猜想的 Lean 4 简短证明。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     }
   ]

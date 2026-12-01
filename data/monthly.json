@@ -60,8 +60,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Towards a More Autonomous Agent System",
-      "summaryIsTranslation": false,
+      "summaryZh": "迈向更自主的智能体系统。",
+      "summaryIsTranslation": true,
       "growthPercent": 85.3
     },
     {
@@ -106,8 +106,8 @@
       "statuses": [
         "新项目爆发"
       ],
-      "summaryZh": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
-      "summaryIsTranslation": false,
+      "summaryZh": "GeForce 显卡跑 AI 只有一半速度，这个项目为 20/30/40 系修复该问题，FP16、BF16、TF32 张量吞吐最高提升 2 倍。",
+      "summaryIsTranslation": true,
       "growthPercent": 35.8
     },
     {
@@ -163,8 +163,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-      "summaryIsTranslation": false,
+      "summaryZh": "运行在 Android 设备本地的 AI 智能体，可操作应用和网页替你完成任务。",
+      "summaryIsTranslation": true,
       "growthPercent": 71.8
     },
     {
@@ -218,8 +218,8 @@
       "statuses": [
         "新项目爆发"
       ],
-      "summaryZh": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-      "summaryIsTranslation": false,
+      "summaryZh": "一个智能体技能，用于绘制真实机械与复杂系统的精细交互式等轴测插图，可生成带 WebGL 着色器和 3D 效果的 SVG。",
+      "summaryIsTranslation": true,
       "growthPercent": 21.8
     },
     {
@@ -265,8 +265,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)",
-      "summaryIsTranslation": false,
+      "summaryZh": "让 Switch 游戏原生运行在 iPhone、iPad 和 Mac 上：把 NSP 文件夹转成未签名 IPA，内含 NSO 重写器、Horizon HLE 宿主和 NVN 转 Metal 层。",
+      "summaryIsTranslation": true,
       "growthPercent": 37.5
     },
     {
@@ -328,7 +328,7 @@
         "生产可用"
       ],
       "summaryZh": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 71.5
     },
     {
@@ -381,8 +381,8 @@
       "statuses": [
         "新项目爆发"
       ],
-      "summaryZh": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
-      "summaryIsTranslation": false,
+      "summaryZh": "11 个用于日内交易的 Claude 技能：批量扫描图表、追踪突发新闻、把握进出场时机，并在投入资金前回放每种结果。",
+      "summaryIsTranslation": true,
       "growthPercent": 61.0
     },
     {
@@ -434,8 +434,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-      "summaryIsTranslation": false,
+      "summaryZh": "把《塞尔达传说：王国之泪》静态重编译为 Windows 和 Linux x86-64 原生程序，使用 Vulkan 渲染，不含游戏文件。",
+      "summaryIsTranslation": true,
       "growthPercent": 68.3
     },
     {
@@ -482,7 +482,7 @@
         "生产可用"
       ],
       "summaryZh": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 39.0
     },
     {
@@ -549,8 +549,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Experience-Driven Black-Box Cost Control for Coding Agents",
-      "summaryIsTranslation": false,
+      "summaryZh": "面向编码智能体的经验驱动黑盒成本控制。",
+      "summaryIsTranslation": true,
       "growthPercent": 60.9
     },
     {
@@ -607,7 +607,7 @@
         "生产可用"
       ],
       "summaryZh": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 51.0
     },
     {
@@ -654,7 +654,7 @@
         "生产可用"
       ],
       "summaryZh": "暂无介绍",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 16.8
     },
     {
@@ -712,8 +712,8 @@
       "statuses": [
         "新项目爆发"
       ],
-      "summaryZh": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-      "summaryIsTranslation": false,
+      "summaryZh": "11 个免费的 Claude 技能，用于克隆任意应用：逆向分析、重新实现、测试缺陷，再修掉用户不满的地方。MIT 协议免费。",
+      "summaryIsTranslation": true,
       "growthPercent": 38.2
     },
     {
@@ -782,7 +782,7 @@
         "生产可用"
       ],
       "summaryZh": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 41.4
     },
     {
@@ -836,8 +836,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "summaryIsTranslation": false,
+      "summaryZh": "从零重写并开源全世界的软件。",
+      "summaryIsTranslation": true,
       "growthPercent": 39.4
     },
     {
@@ -893,7 +893,7 @@
         "生产可用"
       ],
       "summaryZh": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 40.9
     },
     {
@@ -940,7 +940,7 @@
         "生产可用"
       ],
       "summaryZh": "暂无介绍",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 35.4
     },
     {
@@ -1004,7 +1004,7 @@
         "生产可用"
       ],
       "summaryZh": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 27.0
     },
     {
@@ -1050,8 +1050,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "WordCraft: an open-source, clean-room word processor in pure Rust",
-      "summaryIsTranslation": false,
+      "summaryZh": "WordCraft：用纯 Rust 从零实现的开源文字处理软件。",
+      "summaryIsTranslation": true,
       "growthPercent": 10.4
     },
     {
@@ -1097,8 +1097,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
-      "summaryIsTranslation": false,
+      "summaryZh": "DeepInfer：面向 DeepSeek 模型的高性能大规模推理框架。",
+      "summaryIsTranslation": true,
       "growthPercent": 6.7
     },
     {
@@ -1157,8 +1157,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
-      "summaryIsTranslation": false,
+      "summaryZh": "在 Apple 芯片 Mac、iPhone 和 iPad 上原生运行《王国之泪》和《旷野之息》。不是模拟器，游戏 ARM64 代码直接执行，NVN 接口用 Metal 重写。需自备游戏文件。",
+      "summaryIsTranslation": true,
       "growthPercent": 20.5
     },
     {
@@ -1206,7 +1206,7 @@
         "生产可用"
       ],
       "summaryZh": "暂无介绍",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 8.0
     },
     {
@@ -1252,8 +1252,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "CADCraft: computer-aided design and drafting — an open-source, clean-room CAD application in pure Rust",
-      "summaryIsTranslation": false,
+      "summaryZh": "CADCraft：计算机辅助设计与绘图工具，用纯 Rust 从零实现的开源 CAD 应用。",
+      "summaryIsTranslation": true,
       "growthPercent": 15.2
     },
     {
@@ -1360,8 +1360,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
-      "summaryIsTranslation": false,
+      "summaryZh": "EffectCraft：用纯 Rust 从零编写的开源动态图形与合成工具。",
+      "summaryIsTranslation": true,
       "growthPercent": 12.2
     },
     {
@@ -1476,8 +1476,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.",
-      "summaryIsTranslation": false,
+      "summaryZh": "GridCraft：用纯 Rust 从零实现的开源电子表格，出自 ArtCraft。",
+      "summaryIsTranslation": true,
       "growthPercent": 12.5
     },
     {
@@ -1612,7 +1612,7 @@
         "生产可用"
       ],
       "summaryZh": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 2.4
     },
     {
@@ -1861,7 +1861,7 @@
       "source": "trending",
       "sizeKb": 0,
       "summaryZh": "The only downloader you need. 下载器的集大成者。",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "htmlRefreshError": "IncompleteRead(327680 bytes read)",
       "rankDelta": null,
       "presentPrevious": false,
@@ -2059,7 +2059,7 @@
       "source": "trending",
       "sizeKb": 0,
       "summaryZh": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "htmlRefreshedAt": "2026-11-30T21:55:25+08:00",
       "rankDelta": null,
       "presentPrevious": false,
@@ -2495,7 +2495,7 @@
       "sizeKb": 332895,
       "updatedAt": "2026-11-30",
       "summaryZh": "Star Ebony-Vinyl / dsh-our-free-model 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "htmlRefreshedAt": "2026-11-30T21:55:03+08:00",
       "rankDelta": -40,
       "presentPrevious": true,
@@ -2551,7 +2551,7 @@
       "source": "trending",
       "sizeKb": 0,
       "summaryZh": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "htmlRefreshedAt": "2026-11-30T21:55:57+08:00",
       "rankDelta": null,
       "presentPrevious": false,
@@ -2854,7 +2854,7 @@
         "生产可用"
       ],
       "summaryZh": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 1.9
     },
     {
@@ -4437,8 +4437,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "The most advanced GTA VI PC Port",
-      "summaryIsTranslation": false,
+      "summaryZh": "号称最先进的《GTA VI》PC 移植版。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4554,7 +4554,7 @@
         "生产可用"
       ],
       "summaryZh": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 1.7
     },
     {
@@ -4615,8 +4615,8 @@
       "statuses": [
         "生产可用"
       ],
-      "summaryZh": "The open-source agent for CI/CD reliability.",
-      "summaryIsTranslation": false,
+      "summaryZh": "面向 CI/CD 可靠性的开源智能体。",
+      "summaryIsTranslation": true,
       "growthPercent": 1.4,
       "rankDelta": null,
       "functionTags": []
@@ -4868,8 +4868,8 @@
       "statuses": [
         "生产可用"
       ],
-      "summaryZh": "Your Android phone and your PC, working as one. Windows and Linux. Local-first, end-to-end encrypted, no account.",
-      "summaryIsTranslation": false,
+      "summaryZh": "把 Android 手机和电脑连成一体，支持 Windows 和 Linux，本地优先、端到端加密、无需账号。",
+      "summaryIsTranslation": true,
       "growthPercent": 2.8
     },
     {
@@ -5173,7 +5173,7 @@
         "生产可用"
       ],
       "summaryZh": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 1.4
     },
     {
@@ -5472,8 +5472,8 @@
       "statuses": [
         "生产可用"
       ],
-      "summaryZh": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
-      "summaryIsTranslation": false,
+      "summaryZh": "面向团队及其智能体的 AI 原生引擎，支持多框架、多智能体、可自托管。",
+      "summaryIsTranslation": true,
       "growthPercent": 1.8
     },
     {
@@ -5568,8 +5568,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "Cursor plugin specification and official plugins",
-      "summaryIsTranslation": false,
+      "summaryZh": "Cursor 插件规范与官方插件集合。",
+      "summaryIsTranslation": true,
       "growthPercent": 0.8,
       "rankDelta": null,
       "functionTags": []
@@ -5683,7 +5683,7 @@
         "生产可用"
       ],
       "summaryZh": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 1.7
     },
     {
@@ -5776,7 +5776,7 @@
         "生产可用"
       ],
       "summaryZh": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
-      "summaryIsTranslation": false,
+      "summaryIsTranslation": true,
       "growthPercent": 3.3
     },
     {

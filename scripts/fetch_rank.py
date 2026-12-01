@@ -102,6 +102,10 @@ def clean_text(value: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(value or "")).strip()
 
 
+def has_cjk(value: str) -> bool:
+    return bool(re.search(r"[\u3400-\u9fff]", value or ""))
+
+
 def parse_int(value: str) -> int:
     match = re.search(r"[\d,]+", value or "")
     return int(match.group(0).replace(",", "")) if match else 0
@@ -518,7 +522,8 @@ def build_period(period: str, pool: dict[str, dict[str, Any]], trending: list[di
         description = item.get("description", "")
         translated = translations.get(item["fullName"], "")
         item["summaryZh"] = translated or description or "暂无介绍"
-        item["summaryIsTranslation"] = bool(translated and translated != description)
+        # A description already written in Chinese needs no "untranslated" flag.
+        item["summaryIsTranslation"] = bool(translated) or has_cjk(description)
         item["growthPercent"] = round(item.get("periodStars", 0) / max(item.get("stars", 1), 1) * 100, 1)
     return {
         "period": period,
@@ -539,7 +544,7 @@ def tag_counts(items: list[dict[str, Any]]) -> dict[str, int]:
     return dict(sorted(counts.items(), key=lambda pair: (-pair[1], pair[0])))
 
 
-def _enrich_archive_item(item: dict[str, Any]) -> dict[str, Any]:
+def _enrich_archive_item(item: dict[str, Any], translations: dict[str, str] | None = None) -> dict[str, Any]:
     if not item.get("categories"):
         item["categories"] = categories(item)
         item["category"] = item["categories"][0]
@@ -547,7 +552,11 @@ def _enrich_archive_item(item: dict[str, Any]) -> dict[str, Any]:
         item["functionTags"] = function_tags(item)
     if item.get("statuses") is None:
         item["statuses"] = statuses(item, item.get("periodStars", 0))
-    if not item.get("summaryZh"):
+    translated = (translations or {}).get(item.get("fullName", ""), "")
+    if translated:
+        item["summaryZh"] = translated
+        item["summaryIsTranslation"] = translated != (item.get("description") or "")
+    elif not item.get("summaryZh"):
         item["summaryZh"] = item.get("description") or "暂无介绍"
     return item
 
@@ -605,10 +614,11 @@ def monthly_archive() -> dict[str, dict[str, Any]]:
             f"{current_key}-01 至 {today.isoformat()}",
         )
 
+    translations = load_translations()
     ordered = dict(sorted(result.items(), reverse=True)[:MONTHLY_ARCHIVE_MONTHS])
     for key, board in ordered.items():
         label = f"{int(key.split('-')[1])}月新增"
-        items = [_enrich_archive_item(dict(item)) for item in board.get("items", [])[:100]]
+        items = [_enrich_archive_item(dict(item), translations) for item in board.get("items", [])[:100]]
         for item in items:
             item["periodLabel"] = label
         board["items"] = items
