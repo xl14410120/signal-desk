@@ -451,7 +451,7 @@
           <div class="segmented" id="month-controls"></div>
         </div>
         <div class="control-group refresh-control">
-          <button class="refresh-button" id="refresh-button" type="button" title="用 GitHub Search API 拉取当前周期的最新候选">
+          <button class="refresh-button" id="refresh-button" type="button" title="同步仓库快照，并用第三方榜单校验最新 Star 与新增">
             <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M16.5 8A6.5 6.5 0 1 0 17 12"/><path d="M17 3v5h-5"/></svg>刷新数据
           </button>
         </div>
@@ -505,7 +505,7 @@
             <tr><td>历史快照</td><td>过去抓到过的项目，保持榜单连续性</td><td>补充</td></tr>
           </tbody>
         </table>
-        <p>去重后当前候选池是 490 条，再从中排序取前 100。这一步只定名单，不排序。</p>
+        <p>三路去重后形成候选池，再从中排序取前 100。这一步只定名单，不排序。候选池规模随每次抓取变化，页面不写死数字。</p>
 
         <h3>三、本期新增 +N 怎么算</h3>
         <p>对每个进池项目，按下面顺序判断，命中就停。</p>
@@ -523,22 +523,31 @@
         <h3>四、两个真实例子</h3>
         <div class="example">
           <p><strong>A. deepseek-ai/dsh-superagent-prototype，网站日榜第 1</strong></p>
-          <p>来源是 Search API，不在官方 Trending 页上，所以命中快照差分。11-30 快照 3,660 Star，12-01 当前 24,931 Star，相减得到 <strong>+21,271</strong>，全场最高，排第 1。</p>
+          <p>来源是 Search API，不在官方 Trending 页上，所以命中快照差分。11-30 快照 3,660 Star，12-01 当前 24,950 Star，相减得到 <strong>+21,290</strong>，全场最高，排第 1。</p>
           <p><strong>B. elementalsouls/Claude-BugHunter，官方 Trending 第 1，网站第 22</strong></p>
           <p>来源是 Trending 页，命中官方新增。GitHub 直接给了 +1,516，代码不再差分，用它排序，排第 22。</p>
         </div>
 
         <h3>五、为什么第一名对不上</h3>
-        <p>两件事同时发生。一是名单不同，官方只展示 25 条，A 项目不在上面，本站用 Search API 把它捞了进来。二是算法不同，本站的 +21,271 是当前 Star 减昨天快照自己算的，官方的 +1,516 是它自己的口径。两套数直接比大小。</p>
+        <p>两件事同时发生。一是名单不同，官方只展示 25 条，A 项目不在上面，本站用 Search API 把它捞了进来。二是算法不同，本站的 +21,290 是当前 Star 减昨天快照自己算的，官方的 +1,516 是它自己的口径。两套数直接比大小。</p>
 
         <h3>六、月榜按自然月切换</h3>
         <p>月榜不再滚动 30 天，而是 10 月、11 月、12 月各自独立，顶部可切换。12 月榜基线是 11-30 快照，从 12-01 起算；10 月用完整自然月归档，区间 10-01 到 10-31。月榜不用 GitHub 官方给的新增量，因为官方月榜是滚动 30 天口径，套到自然月会虚高。</p>
         <p class="warn">11 月例外。缺少 11-01 的星标快照，无法做严格自然月差分。11 月存档采用 11-30 当天的滚动 30 天月榜，数据与榜单页均有标注。这是真实历史快照，不是当前数据冒充，但口径与 10 月、12 月不同，跨月比较时留意。</p>
 
-        <h3>七、数据来源与字段约定</h3>
-        <p>榜单数据来自 GitHub Trending 快照，刷新按钮从公开榜单仓库拉取最新日 / 周 / 月数据，地址为 <code>raw.githubusercontent.com</code>，失败时回退 jsDelivr，不依赖 GitHub API。浏览器端只做一次读取，不改写服务端数据。</p>
+        <h3>七、刷新按钮的取值逻辑</h3>
+        <p>分两层。<strong>主数据源</strong>是本仓库的快照文件，刷新按钮从 <code>raw.githubusercontent.com</code> 拉取日 / 周 / 月三份 <code>.json</code>，失败回退 jsDelivr。这一层决定名单、分类、中文简介、Topics、License、创建时间，以及历史快照和月度归档。浏览器只读取，不改写仓库。</p>
+        <p><strong>实时校验层</strong>是可选的第三方榜单。刷新时并行请求 GitNova（日 / 周 / 月三档）和 OSS Radar（仅日榜），按各自返回的数据时间选最新的一份。命中本地项目的，只覆盖两个字段：当前总 Star 用第三方的 <code>stars</code>，本期新增用实测增速（GitNova 的 <code>velocity</code>、OSS Radar 的 <code>starsGained24h</code>），然后按 +N 降序重排并更新名次。预测值 <code>est_today</code> 不用，它是估算。</p>
+        <p>没有命中的项目保留本地快照的 Star 和新增，分类、中文简介、历史、归档一律不被第三方改写。校验层只覆盖名单交集，不往榜单里塞第三方独有的新项目，避免引入没有中文简介和分类的条目。如果第三方给出的 Star 比本地快照还低，说明这份校验数据对该项目更旧，整条跳过，不覆盖也不让 Star 倒退。提示里的「命中 N / 总数 项实时校验」是实际覆盖数与该榜项目总数，后面会列出因数据更旧而保留本地值的条目数。</p>
+        <p class="warn">第三方没有返回响应、超时、字段异常或一条都没命中时，整层跳过，排名和新增直接采用主数据源里服务端算好的 <code>rank</code> 与 <code>periodStars</code>，不重新计算，也不会把增量算成 0。这是修复过的行为：早期版本用浏览器本地存储的上次 Star 做差分，主数据源没更新时差分全是 0，排序退化成按总 Star 降序，导致 <code>superpowers</code> 被顶到第一。现在已经删除这条路径。</p>
+        <p>数据时间以提示里显示的为准。校验层最快约 30 分钟刷新一次，点按钮拿到的是第三方最近一次快照，不是点击那一秒的实时值。主数据源更新频率取决于仓库快照的生成频率。</p>
+        <p>刷新成功后结果会存到浏览器本地，下次打开或按 F5 时优先使用这份缓存，只要它比页面内嵌的快照新、且没有超过 24 小时。缓存过期或比内嵌快照旧时自动丢弃，回到内嵌版本。换设备、换浏览器或清理站点数据会丢失这份缓存，需要重新点一次刷新。缓存带版本号，页面结构升级后旧缓存自动失效并清理，恢复时也会补齐缺失的头像字段。</p>
+        <p>历史里的「昨日 / 前天」是各自日期的真实快照，不是用当前数据冒充。如果仓库有一段时间没有生成新快照，今日和昨日可能指向同一份内容，时间戳相同属正常现象，不代表切换失效。月榜的历史归档同理。</p>
+        <p>月榜当月跟随刷新结果更新，10 月、11 月这类历史归档不受影响。热榜视图按本期新增降序，总榜视图按累计 Star 降序，两者是同一批项目的两种排法，榜首不同是正常的。</p>
+
+        <h3>八、字段与展示约定</h3>
         <p>页面只使用快照里已有的字段。语言、License、创建时间、主页等缺失时统一显示「未收录」，不估算、不补全、不用 0 冒充。本期新增没有基线时同样显示「未收录」，不按 0 处理。</p>
-        <p>排名变化对比上一期；<code>NEW</code> 表示项目在当期快照首次出现；强度条按当前视图最高的本期新增量归一化。本地快照差分需要满 30 分钟基线，间隔太短时不会伪造 +0。</p>
+        <p>排名变化对比上一期；<code>NEW</code> 表示项目在当期快照首次出现；强度条按当前视图最高的本期新增量归一化。被校验层覆盖的项目，详情里标注数据来源为第三方名，未被覆盖的沿用本地快照口径。同一份榜单里两种口径并存是预期行为，跨来源比较 +N 时留意。</p>
       </div>
     </section>
   </div>
@@ -549,7 +558,27 @@
   <script>
     'use strict';
     const SNAPSHOT = JSON.parse(document.getElementById('snapshot-data').textContent);
-    let liveSnapshot = null;
+    const SYNC_STORE_KEY = 'signaldesk.sync.v2';
+    const SYNC_TTL_MS = 24 * 60 * 60 * 1000;
+    function readSyncSnapshot() {
+      try {
+        localStorage.removeItem('signaldesk.sync.v1');
+        const cached = JSON.parse(localStorage.getItem(SYNC_STORE_KEY) || 'null');
+        if (!cached || !cached.periods || !cached.periods.daily?.items?.length) return null;
+        if (Date.now() - Number(cached.savedAt || 0) > SYNC_TTL_MS) { localStorage.removeItem(SYNC_STORE_KEY); return null; }
+        const baseTime = Date.parse(SNAPSHOT.periods.daily?.updatedAt || '') || 0;
+        const cachedTime = Date.parse(cached.periods.daily.updatedAt || '') || 0;
+        if (cachedTime <= baseTime) return null;
+        // 缓存可能来自旧版字段结构，恢复时补齐头像映射，避免默认头像。
+        for (const period of Object.keys(cached.periods)) {
+          const items = cached.periods[period]?.items;
+          if (!Array.isArray(items)) continue;
+          items.forEach(item => { if (!item.avatar && item.ownerAvatar) item.avatar = item.ownerAvatar; });
+        }
+        return cached;
+      } catch { return null; }
+    }
+    let liveSnapshot = readSyncSnapshot();
     const state = { period: 'daily', view: 'trending', history: 'today', month: null, categories: [], statuses: [], query: '', limit: 20, selectedId: null };
     const MONTH_KEYS = Object.keys(SNAPSHOT.monthlyArchive || {}).sort().reverse();
     if (!state.month && MONTH_KEYS.length) state.month = MONTH_KEYS[0];
@@ -582,11 +611,15 @@
     const monthLabel = key => key ? `${Number(key.slice(5))}月` : '本月';
     const getPeriod = () => {
       if (state.period === 'monthly') {
-        if (state.month === 'current') return liveSnapshot?.periods?.monthly || SNAPSHOT.periods.monthly;
+        const currentMonth = MONTH_KEYS[0];
+        if (state.month === 'current' || state.month === currentMonth) {
+          return liveSnapshot?.periods?.monthly
+            || SNAPSHOT.monthlyArchive?.[currentMonth]
+            || SNAPSHOT.periods.monthly
+            || emptyPeriod('monthly');
+        }
         const archived = SNAPSHOT.monthlyArchive?.[state.month];
-        if (archived) return archived;
-        if (state.month === MONTH_KEYS[0]) return liveSnapshot?.periods?.monthly || SNAPSHOT.periods.monthly;
-        return emptyPeriod('monthly');
+        return archived || emptyPeriod('monthly');
       }
       return state.history === 'today'
         ? (liveSnapshot?.periods?.[state.period] || SNAPSHOT.periods[state.period])
@@ -619,169 +652,154 @@
       return STATUS_ORDER.filter(status => counts.has(status)).map(status => [status, counts.get(status)]);
     }
 
-    // ---- 通过 GitHub Search API 在浏览器端刷新 ----
-    // GitHub 没有 Trending API，Search API 只能近似：按窗口内新建且高 Star 的仓库取前 100。
-    // 本期新增靠 localStorage 里的上一次 Star 快照做差；没有基线时显示未收录，不估算。
-    const API_DAYS = { daily: 1, weekly: 7, monthly: 30 };
-    const API_LABEL = { daily: { label: '日榜', window: '近 24 小时', periodLabel: '近 24 小时新增' }, weekly: { label: '周榜', window: '近 7 天', periodLabel: '近 7 天新增' }, monthly: { label: '月榜', window: '近 30 天', periodLabel: '近 30 天新增' } };
-    const STAR_STORE_KEY = 'signaldesk.stars.v1';
-    const RANK_STORE_KEY = 'signaldesk.ranks.v1';
-    const API_CATEGORY_RULES = [
-      ['Skills/MCP工具', ['skill', 'mcp', 'plugin', '技能']],
-      ['AI/智能体', ['agent', 'ai', 'llm', 'gpt', 'model', '人工智能', '智能体', '大模型']],
-      ['安全/审计', ['security', 'audit', 'vulnerab', 'red-team', 'pentest', '漏洞', '审计']],
-      ['多媒体/视频', ['video', 'audio', 'image', 'media', '视频', '图像', '音频']],
-      ['数据/数据库', ['database', 'postgres', 'redis', 'data', 'etl', '数据库', '数据']],
-      ['部署/运维', ['devops', 'docker', 'kubernetes', 'deploy', '运维', '部署']],
-      ['前端/Web', ['frontend', 'react', 'vue', 'web', 'browser', '前端']],
-      ['学术/研究', ['research', 'paper', 'arxiv', 'math', '研究', '论文']],
-      ['开发工具/CLI', ['cli', 'terminal', 'command', 'sdk', 'compiler', 'tool', '开发工具']],
-    ];
-    const API_FUNCTION_RULES = [
-      ['Agent Skills', ['agent skill', 'skills', 'skillkit', 'claude skill']],
-      ['MCP Server', ['mcp server', 'model context protocol', 'mcp']],
-      ['浏览器自动化', ['browser', 'playwright', 'puppeteer', 'selenium']],
-      ['代码代理', ['coding agent', 'code agent', 'opencode']],
-      ['工作流编排', ['workflow', 'orchestrat', 'automation']],
-      ['知识检索', ['knowledge', 'rag', 'retrieval', 'search']],
-      ['安全审计', ['security', 'audit', 'bug bounty', 'pentest']],
-      ['数据连接', ['database', 'postgres', 'supabase', 'data connector']],
-      ['文档处理', ['document', 'docs', 'pdf', 'notion']],
-      ['云端服务', ['cloud', 'deploy', 'serverless', 'docker']],
-    ];
-    const API_LANGUAGE_COLORS = { Python: '#3572A5', TypeScript: '#3178c6', JavaScript: '#f1e05a', Shell: '#89e051', Rust: '#dea584', Go: '#00ADD8', Java: '#b07219', Kotlin: '#A97BFF', Swift: '#F05138', Ruby: '#701516', PHP: '#4F5D95', C: '#555555', 'C++': '#f34b7d', 'C#': '#178600', HTML: '#e34c26', CSS: '#563d7c' };
-    const readStore = key => { try { return JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch { return {}; } };
-    const writeStore = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} };
-    const apiText = repo => [repo.full_name || '', repo.description || '', ...(repo.topics || [])].join(' ').toLowerCase();
-    function apiCategories(repo) {
-      const text = apiText(repo);
-      const found = API_CATEGORY_RULES.filter(([, words]) => words.some(word => text.includes(word))).map(([name]) => name);
-      return (found.length ? found : ['其他']).slice(0, 3);
-    }
-    function apiFunctionTags(repo, categories) {
-      if (!categories.includes('Skills/MCP工具')) return [];
-      const text = apiText(repo);
-      return API_FUNCTION_RULES.filter(([, words]) => words.some(word => text.includes(word))).map(([name]) => name).slice(0, 3);
-    }
-    function apiStatuses(repo, periodStars, presentPrevious, now) {
-      const result = [];
-      const age = repo.created_at ? Math.floor((now - new Date(repo.created_at.slice(0, 10) + 'T00:00:00Z')) / 86400000) : 9999;
-      if (age < 90 && periodStars >= 500) result.push('新项目爆发');
-      if (presentPrevious) result.push('持续上升');
-      const pushedAge = repo.pushed_at ? Math.floor((now - new Date(repo.pushed_at.slice(0, 10) + 'T00:00:00Z')) / 86400000) : 9999;
-      if (repo.license && pushedAge <= 30) result.push('生产可用');
-      const text = apiText(repo);
-      if (text.includes('good-first-issue') || text.includes('good first issue')) result.push('新手友好');
-      return result.length ? result : ['观察'];
-    }
+    // ---- 刷新：仓库快照为主数据源，第三方榜单只做实时校验层 ----
+    const API_LABEL = { daily: { label: '日榜', window: '近 24 小时', periodLabel: '近 24 小时新增' }, weekly: { label: '周榜', window: '近 7 天', periodLabel: '近 7 天新增' }, monthly: { label: '月榜', window: '本月', periodLabel: '本月新增' } };
     function setApiNote(message, tone) {
       const note = $('#api-note');
       note.textContent = message || '';
       note.hidden = !message;
       if (tone) note.dataset.tone = tone; else delete note.dataset.tone;
     }
+    const LIVE_PERIOD_PARAM = { daily: 'past_24_hours', weekly: 'past_week', monthly: 'past_month' };
+    const LIVE_SOURCES = {
+      gitnova: {
+        name: 'GitNova',
+        url: period => `https://gitnova.dev/api/v1/trends/repos?period=${LIVE_PERIOD_PARAM[period]}&limit=50`,
+        time: payload => payload.updated_at,
+        map: payload => (payload.items || []).map(item => ({
+          fullName: item.full_name, stars: item.stars, periodStars: item.velocity,
+        })),
+      },
+      ossradar: {
+        name: 'OSS Radar',
+        url: () => 'https://ossradar.net/api/v1/trending',
+        time: payload => payload.generatedAt,
+        map: payload => (payload.repos || []).map(item => ({
+          fullName: item.fullName, stars: item.stars, periodStars: item.starsGained24h,
+        })),
+      },
+    };
+    async function fetchJson(url, timeoutMs = 9000) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      try {
+        const response = await fetch(url, { cache: 'no-store', signal: controller.signal });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return await response.json();
+      } finally { clearTimeout(timer); }
+    }
+    async function fetchLiveLayer(period) {
+      const candidates = [];
+      const tasks = ['gitnova', ...(period === 'daily' ? ['ossradar'] : [])].map(async key => {
+        const source = LIVE_SOURCES[key];
+        try {
+          const payload = await fetchJson(source.url(period));
+          const rows = source.map(payload).filter(row => row.fullName && Number.isFinite(Number(row.stars)) && Number.isFinite(Number(row.periodStars)));
+          const timeValue = Date.parse(source.time(payload) || '');
+          if (!rows.length || Number.isNaN(timeValue)) return;
+          candidates.push({ name: source.name, updatedAt: source.time(payload), timeValue, rows });
+        } catch { /* 第三方不可用时静默回退到自有快照 */ }
+      });
+      await Promise.all(tasks);
+      if (!candidates.length) return null;
+      candidates.sort((a, b) => b.timeValue - a.timeValue);
+      const chosen = candidates[0];
+      const byName = new Map(chosen.rows.map(row => [row.fullName.toLowerCase(), row]));
+      return { name: chosen.name, updatedAt: chosen.updatedAt, timeValue: chosen.timeValue, byName, coverage: chosen.rows.length };
+    }
+    function applyLiveLayer(period, base, layer) {
+      let hit = 0;
+      let stale = 0;
+      const items = base.items.map(source => {
+        const fresh = layer.byName.get(String(source.fullName || '').toLowerCase());
+        if (!fresh) return { ...source };
+        const stars = Number(fresh.stars);
+        const baseStars = Number(source.stars) || 0;
+        // 第三方 Star 低于本地快照，说明这份校验数据对该项目更旧，整条跳过，避免数据倒退和口径混合。
+        if (stars < baseStars) { stale += 1; return { ...source }; }
+        hit += 1;
+        const periodStars = Math.max(0, Number(fresh.periodStars));
+        return {
+          ...source,
+          stars,
+          periodStars,
+          growthPercent: stars > 0 ? Number((periodStars / stars * 100).toFixed(1)) : null,
+          growthSource: 'live-check',
+          growthExact: true,
+          liveChecked: true,
+          source: layer.name,
+        };
+      });
+      items.sort((a, b) => b.periodStars - a.periodStars || b.stars - a.stars);
+      items.forEach((item, index) => { item.rank = index + 1; });
+      const tagCounts = {};
+      items.forEach(item => (item.categories || []).forEach(category => { tagCounts[category] = (tagCounts[category] || 0) + 1; }));
+      return {
+        ...base, items, tagCounts, count: items.length,
+        updatedAt: layer.updatedAt,
+        liveSource: layer.name,
+        liveCoverage: hit,
+        liveStale: stale,
+        baseUpdatedAt: base.updatedAt,
+      };
+    }
     async function refreshFromGitHub() {
       const button = $('#refresh-button');
       if (button.disabled) return;
       button.disabled = true;
       button.dataset.loading = 'true';
-      setApiNote('正在拉取最新数据……');
+      setApiNote('正在同步数据……');
       try {
-        const starStore = readStore(STAR_STORE_KEY);
-        const rankStore = readStore(RANK_STORE_KEY);
-        const metaStore = readStore('signaldesk.meta.v1');
-        const now = Date.now();
-        const lastRefreshAt = Number(metaStore.lastRefreshAt) || 0;
-        const hasBaseline = now - lastRefreshAt >= 30 * 60 * 1000;
-        const nextPeriods = {};
-        const nextStars = {};
-        const nextRanks = {};
         const DATA_BASE = 'https://raw.githubusercontent.com/xl14410120/signal-desk/main/data';
         const CDN_BASE = 'https://cdn.jsdelivr.net/gh/xl14410120/signal-desk@main/data';
         const fetchPeriod = async period => {
           const path = `${period}.json`;
-          const urls = [`${DATA_BASE}/${path}`, `${CDN_BASE}/${path}`];
           let lastError;
-          for (const url of urls) {
+          for (const url of [`${DATA_BASE}/${path}`, `${CDN_BASE}/${path}`]) {
             try {
-              const response = await fetch(url, { cache: 'no-store' });
-              if (!response.ok) throw new Error(`HTTP ${response.status}`);
-              const payload = await response.json();
+              const payload = await fetchJson(url, 12000);
               if (!Array.isArray(payload.items) || !payload.items.length) throw new Error('没有返回候选项目');
-              return { payload, url };
+              return payload;
             } catch (error) { lastError = error; }
           }
-          throw new Error(`${API_LABEL[period].label}数据拉取失败：${lastError ? lastError.message : '未知错误'}`);
+          throw new Error(`${API_LABEL[period].label}快照拉取失败：${lastError ? lastError.message : '未知错误'}`);
         };
-        for (const period of ['daily', 'weekly', 'monthly']) {
-          const { payload } = await fetchPeriod(period);
-          const oldRanks = rankStore[period] || {};
-          const ranked = payload.items.map(source => {
-            const name = source.fullName;
-            const prevStars = starStore[name];
-            let periodStars, growthSource;
-            if (typeof prevStars === 'number' && hasBaseline) {
-              periodStars = Math.max(0, source.stars - prevStars);
-              growthSource = 'snapshot';
-            } else if (typeof source.periodStars === 'number' && source.periodStars > 0) {
-              periodStars = source.periodStars;
-              growthSource = source.growthSource || 'snapshot';
-            } else {
-              periodStars = 0;
-              growthSource = 'unavailable';
-            }
-            return { source, name, periodStars, growthSource, presentPrevious: typeof oldRanks[name] === 'number' };
-          });
-          ranked.sort((a, b) => b.periodStars - a.periodStars || b.source.stars - a.source.stars);
-          const items = ranked.map((entry, index) => {
-            const { source, name, periodStars, growthSource, presentPrevious } = entry;
-            const rank = index + 1;
-            const categories = (source.categories && source.categories.length) ? source.categories.slice(0, 3) : apiCategories(source);
-            const owner = source.owner || name.split('/')[0];
-            nextStars[name] = source.stars;
-            const summaryText = source.summaryZh || '';
-            return {
-              rank, fullName: name, owner, name: source.name || name.split('/')[1], url: source.url,
-              description: source.description || '', language: source.language || 'Unknown',
-              languageColor: source.languageColor || API_LANGUAGE_COLORS[source.language] || '#9aa3af',
-              stars: source.stars, forks: source.forks || 0,
-              periodStars, periodLabel: API_LABEL[period].periodLabel, growthSource, growthExact: !!source.growthExact,
-              createdAt: source.createdAt || '', pushedAt: source.pushedAt || '',
-              topics: source.topics || [], license: source.license || '',
-              avatar: source.ownerAvatar || '', ownerAvatar: source.ownerAvatar || '',
-              ownerHomepage: source.ownerHomepage || '', homepage: source.homepage || '',
-              watchers: source.watchers || source.stars, openIssues: source.openIssues || 0, sizeKb: source.sizeKb || 0,
-              defaultBranch: source.defaultBranch || '', archived: !!source.archived, isFork: !!source.isFork,
-              ownerType: source.ownerType || '', contributors: source.contributors || [], enriched: !!source.enriched,
-              tags: source.tags || [], source: 'github-rank-pages', updatedAt: source.updatedAt || new Date().toISOString(),
-              summaryZh: summaryText, summaryIsTranslation: !!summaryText,
-              categories, category: categories[0], functionTags: source.functionTags || apiFunctionTags(source, categories),
-              statuses: source.statuses && source.statuses.length ? source.statuses : apiStatuses(source, periodStars, presentPrevious, now),
-              presentPrevious, rankDelta: presentPrevious ? oldRanks[name] - rank : null,
-            };
-          });
-          nextRanks[period] = nextRanks[period] || {};
-          Object.assign(nextRanks[period], rankStore[period] || {});
-          items.forEach(item => { nextRanks[period][item.fullName] = item.rank; });
-          nextPeriods[period] = {
-            label: API_LABEL[period].label, window: API_LABEL[period].window,
-            updatedAt: payload.updatedAt || new Date().toISOString(), source: 'GitHub 公开榜单数据',
-            count: items.length, tagCounts: payload.tagCounts || {}, items,
+        const periods = ['daily', 'weekly', 'monthly'];
+        const bases = await Promise.all(periods.map(fetchPeriod));
+        const layers = await Promise.all(periods.map(fetchLiveLayer));
+        const nextPeriods = {};
+        periods.forEach((period, index) => {
+          const base = {
+            label: API_LABEL[period].label,
+            window: API_LABEL[period].window,
+            updatedAt: bases[index].updatedAt || new Date().toISOString(),
+            source: '本地快照仓库',
+            count: bases[index].items.length,
+            tagCounts: bases[index].tagCounts || {},
+            items: bases[index].items.map(item => ({ ...item, avatar: item.avatar || item.ownerAvatar || '' })),
           };
-        }
-        writeStore(STAR_STORE_KEY, nextStars);
-        writeStore(RANK_STORE_KEY, nextRanks);
-        writeStore('signaldesk.meta.v1', { lastRefreshAt: now });
+          const layer = layers[index];
+          nextPeriods[period] = layer && layer.coverage > 0 ? applyLiveLayer(period, base, layer) : base;
+        });
         liveSnapshot = { ...SNAPSHOT, generatedAt: new Date().toISOString(), periods: nextPeriods };
+        try {
+          localStorage.setItem(SYNC_STORE_KEY, JSON.stringify({ savedAt: Date.now(), periods: nextPeriods }));
+        } catch { /* 存储不可用时只保留本次会话 */ }
         state.history = 'today';
         state.limit = 20;
         render();
-        const total = ['daily', 'weekly', 'monthly'].reduce((sum, period) => sum + nextPeriods[period].count, 0);
-        setApiNote(`已刷新：日 / 周 / 月共 ${total} 条，榜单时间 ${formatFullTime(nextPeriods.daily.updatedAt)}`);
-        toast('数据已刷新');
+        const daily = nextPeriods.daily;
+        const total = periods.reduce((sum, period) => sum + nextPeriods[period].count, 0);
+        const synced = daily.liveSource;
+        const staleNote = daily.liveStale ? `，${daily.liveStale} 项因校验数据更旧而保留本地值` : '';
+        const note = synced
+          ? `已同步 ${synced} 的快照，数据时间 ${formatFullTime(daily.updatedAt)}；命中 ${daily.liveCoverage} / ${daily.count} 项实时校验${staleNote}，其余沿用本地快照 ${formatFullTime(daily.baseUpdatedAt || SNAPSHOT.periods.daily.updatedAt)}`
+          : `已同步本地快照，数据时间 ${formatFullTime(daily.updatedAt)}；实时校验源未返回数据，排名与新增沿用本地快照`;
+        setApiNote(`${note}（日 / 周 / 月共 ${total} 条）`);
+        toast(synced ? `已同步 ${synced} 快照` : '已同步本地快照');
       } catch (error) {
-        setApiNote(`刷新失败：${error.message}`, 'error');
-        toast('刷新失败，已保留原有数据');
+        setApiNote(`同步失败：${error.message}`, 'error');
+        toast('同步失败，已保留原有数据');
       } finally {
         button.disabled = false;
         delete button.dataset.loading;
@@ -821,7 +839,7 @@
       return `<article class="signal-row" role="row" data-id="${esc(item.fullName)}">
         <div class="rank numeric" role="cell" aria-label="当前视图排名 ${item.viewRank}">${String(item.viewRank).padStart(2, '0')}</div>
         <div class="repo" role="cell">
-          <div class="repo-head"><a class="repo-link" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看 ${esc(item.fullName)}"><img class="avatar" src="${esc(item.avatar)}" alt="" width="28" height="28" loading="lazy"><span class="repo-identity"><span class="repo-owner">${esc(item.owner)}</span><span class="repo-name">${esc(item.name)}</span></span></a>${isNew ? '<span class="new-badge">NEW</span>' : ''}</div>
+          <div class="repo-head"><a class="repo-link" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看 ${esc(item.fullName)}"><img class="avatar" src="${esc(item.avatar || item.ownerAvatar || '../assets/github-mark.png')}" alt="" width="28" height="28" loading="lazy"><span class="repo-identity"><span class="repo-owner">${esc(item.owner)}</span><span class="repo-name">${esc(item.name)}</span></span></a>${isNew ? '<span class="new-badge">NEW</span>' : ''}</div>
           <p class="repo-summary" data-tip="${esc(item.summaryZh || item.description || '简介未收录')}">${esc(item.summaryZh || item.description || '简介未收录')}${!item.summaryIsTranslation && item.summaryZh ? '<span class="sr-only">（原文，未翻译）</span>' : ''}</p>${functionTags}
         </div>
         <div class="numeric" role="cell"><span class="language"><span class="language-dot" style="background:${esc(item.languageColor || '#9aa3af')}"></span>${esc(item.language || '未收录')}</span></div>
@@ -852,7 +870,7 @@
       const functionTags = state.view === 'skills' && item.functionTags?.length ? `<div class="function-tag-list">${item.functionTags.map(tag => `<span class="function-tag">${esc(tag)}</span>`).join('')}</div>` : '';
       return `<article class="signal-row" role="listitem" data-id="${esc(item.fullName)}">
         <div class="rank" aria-label="当前视图排名 ${item.viewRank}">${String(item.viewRank).padStart(2, '0')}</div>
-        <div class="repo"><div class="repo-head"><a class="repo-link" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看 ${esc(item.fullName)}"><img class="avatar" src="${esc(item.avatar)}" alt="" width="32" height="32" loading="lazy"><span class="repo-identity"><span class="repo-owner">${esc(item.owner)}</span><span class="repo-name">${esc(item.name)}</span></span></a>${isNew ? '<span class="new-badge">NEW</span>' : ''}</div></div>
+        <div class="repo"><div class="repo-head"><a class="repo-link" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看 ${esc(item.fullName)}"><img class="avatar" src="${esc(item.avatar || item.ownerAvatar || '../assets/github-mark.png')}" alt="" width="32" height="32" loading="lazy"><span class="repo-identity"><span class="repo-owner">${esc(item.owner)}</span><span class="repo-name">${esc(item.name)}</span></span></a>${isNew ? '<span class="new-badge">NEW</span>' : ''}</div></div>
         <div class="delta" aria-label="排名变化">${deltaMarkup(item)}</div>
         <div class="mobile-metrics"><div><span class="language"><span class="language-dot" style="background:${esc(item.languageColor || '#9aa3af')}"></span>${esc(item.language || '未收录')}</span><div class="stars-value">${fmt(item.stars)}</div><span class="stars-label">总 Star</span></div><div>${growthMarkup(item, max)}</div></div>
         <p class="repo-summary mobile-summary" data-tip="${esc(item.summaryZh || item.description || '简介未收录')}">${esc(item.summaryZh || item.description || '简介未收录')}${!item.summaryIsTranslation && item.summaryZh ? '<span class="sr-only">（原文，未翻译）</span>' : ''}</p>${functionTags}
@@ -1049,11 +1067,11 @@
       const commit = item.latestCommit || item.lastCommit || null;
       const commitText = item.latestCommitAt ? `${formatFullTime(item.latestCommitAt)}${item.latestCommitMessage ? ' · ' + item.latestCommitMessage : ''}` : commit && typeof commit === 'object' ? `${commit.sha ? commit.sha.slice(0, 7) + ' · ' : ''}${commit.message || commit.date || '已收录'}` : (typeof commit === 'string' ? commit : '未收录');
       $('#drawer-content').innerHTML = `
-        <div class="drawer-repo"><img src="${esc(item.avatar)}" alt="${esc(item.owner)} 的头像" width="48" height="48"><div><h3 id="drawer-title">${esc(item.fullName)}</h3><p>${esc(item.ownerType || '仓库')}${item.archived ? ' · 已归档' : ''}${item.isFork ? ' · Fork' : ''}</p></div></div>
+        <div class="drawer-repo"><img src="${esc(item.avatar || item.ownerAvatar || '../assets/github-mark.png')}" alt="${esc(item.owner)} 的头像" width="48" height="48"><div><h3 id="drawer-title">${esc(item.fullName)}</h3><p>${esc(item.ownerType || '仓库')}${item.archived ? ' · 已归档' : ''}${item.isFork ? ' · Fork' : ''}</p></div></div>
         <div class="drawer-badges"><span class="category-chip">${esc(item.category || item.categories?.[0] || '其他')}</span>${!item.presentPrevious || item.rankDelta === null ? '<span class="new-badge">NEW</span>' : ''}<span class="language"><span class="language-dot" style="background:${esc(item.languageColor || '#9aa3af')}"></span>${esc(item.language || '未收录')}</span>${(item.functionTags || []).map(tag => `<span class="function-tag">${esc(tag)}</span>`).join('')}</div>
         <div class="drawer-actions"><a class="drawer-action" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">在 GitHub 查看<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3h7v7M13 3 5 11"/></svg></a>${homepage ? `<a class="drawer-action secondary" href="${homepage}" target="_blank" rel="noopener noreferrer">访问项目主页</a>` : '<span class="drawer-action secondary unavailable">主页未收录</span>'}</div>
         <section class="drawer-section" style="margin-top:0;padding-top:0;border-top:0"><h4>核心指标</h4><dl class="metric-grid"><div class="metric"><dt>总 Star</dt><dd>${fmt(item.stars)}</dd></div><div class="metric"><dt>${esc(item.periodLabel)}</dt><dd class="${item.growthSource === 'unavailable' ? '' : 'accent'}">${item.growthSource === 'unavailable' ? '未收录' : `+${fmt(item.periodStars)}`}</dd></div><div class="metric"><dt>Fork</dt><dd>${fmt(item.forks)}</dd></div><div class="metric"><dt>增长率</dt><dd>${Number.isFinite(Number(item.growthPercent)) ? Number(item.growthPercent).toFixed(1) + '<small>%</small>' : '未收录'}</dd></div><div class="metric"><dt>Watchers</dt><dd>${item.watchers ? fmt(item.watchers) : '未收录'}</dd></div><div class="metric"><dt>开放 Issue</dt><dd>${item.openIssues ? fmt(item.openIssues) : '未收录'}</dd></div></dl>${drawerGrowth(item)}</section>
-        <section class="drawer-section"><h4>仓库元数据</h4><dl class="detail-list"><dt>分类</dt><dd>${esc((item.categories || []).join(' / ') || '未收录')}</dd><dt>License</dt><dd>${esc(valueOr(item.license))}</dd><dt>默认分支</dt><dd>${esc(valueOr(item.defaultBranch))}</dd><dt>创建时间</dt><dd>${esc(valueOr(item.createdAt))}</dd><dt>项目年龄</dt><dd>${ageText(item.createdAt)}</dd><dt>最近推送</dt><dd>${esc(valueOr(item.pushedAt))}</dd><dt>最近 commit</dt><dd>${esc(commitText)}</dd><dt>仓库大小</dt><dd>${esc(size)}</dd><dt>热榜排名</dt><dd>#${item.rank} · ${deltaMarkup(item)}</dd><dt>状态</dt><dd>${esc((item.statuses || []).join(' / ') || '未收录')}</dd></dl></section>
+        <section class="drawer-section"><h4>仓库元数据</h4><dl class="detail-list"><dt>分类</dt><dd>${esc((item.categories || []).join(' / ') || '未收录')}</dd><dt>License</dt><dd>${esc(valueOr(item.license))}</dd><dt>默认分支</dt><dd>${esc(valueOr(item.defaultBranch))}</dd><dt>创建时间</dt><dd>${esc(valueOr(item.createdAt))}</dd><dt>项目年龄</dt><dd>${ageText(item.createdAt)}</dd><dt>最近推送</dt><dd>${esc(valueOr(item.pushedAt))}</dd><dt>最近 commit</dt><dd>${esc(commitText)}</dd><dt>仓库大小</dt><dd>${esc(size)}</dd><dt>热榜排名</dt><dd>#${item.rank} · ${deltaMarkup(item)}</dd><dt>状态</dt><dd>${esc((item.statuses || []).join(' / ') || '未收录')}</dd><dt>指标来源</dt><dd>${item.liveChecked ? `${esc(item.source || '实时校验源')} 校验层，数据时间 ${formatFullTime(item.updatedAt)}` : '本地快照'}</dd></dl></section>
         <section class="drawer-section"><h4>TOPICS</h4><div class="topic-list">${topics}</div></section>
         <section class="drawer-section"><h4>中文介绍</h4><p class="drawer-description">${esc(item.summaryZh || '中文介绍未收录')}</p>${item.summaryZh && /[\u3400-\u9fff]/.test(item.summaryZh) ? '<p class="translation-note">来自当前快照的中文摘要。</p>' : '<p class="translation-note">此条为仓库原文，快照未提供中文翻译。</p>'}</section>
         <section class="drawer-section"><h4>原始描述 / ORIGINAL DESCRIPTION</h4><p class="drawer-description">${esc(item.description || '原始描述未收录')}</p></section>`;
