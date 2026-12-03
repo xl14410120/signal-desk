@@ -305,12 +305,15 @@
     }
     @media (max-width: 720px) {
       body { font-size: 16px; }
-      .topbar { min-height: 53px; padding: 0 16px; }
+      .topbar { min-height: 53px; padding: 0 14px; }
+      .mobile-categories-inner { padding: 8px 14px; }
+      .mobile-statuses { padding: 0 14px 8px; }
       .breadcrumb { font-size: 12px; }
       .breadcrumb .optional, .source-link span, .method-button span { display: none; }
       .source-link { min-width: 44px; justify-content: flex-end; }
       .method-button { min-width: 44px; justify-content: center; padding: 0; }
       .modal-layer { padding: 10px; }
+      .modal-top { padding: 0 16px; }
       .modal-scroll { padding: 20px 16px 26px; }
       .modal-scroll table { font-size: 11px; }
       .modal-scroll th, .modal-scroll td { padding: 7px 6px; }
@@ -320,11 +323,16 @@
       h1 { font-size: 23px; }
       .title-note { margin-top: 6px; font-size: 12px; }
       .snapshot-stamp { display: none; }
-      .control-deck { padding: 9px 0; gap: 8px; }
+      .control-deck { display: grid; grid-template-columns: minmax(0, 1fr) 44px; align-items: center; gap: 8px; padding: 9px 0; }
+      .control-deck > .control-group:first-child { grid-column: 1 / -1; grid-row: 1; }
+      .control-deck .history-control, .control-deck .month-control { grid-column: 1; grid-row: 2; min-width: 0; }
+      .control-deck .refresh-control { grid-column: 2; grid-row: 2; }
       .control-group { gap: 5px; overflow-x: auto; scrollbar-width: none; }
       .control-label { font-size: 12px; }
       .segment { min-width: 46px; min-height: 44px; padding: 0 10px; }
       .history-control .segment { min-width: 66px; padding: 0 7px; font-size: 12px; }
+      .refresh-button { width: 44px; padding: 0; justify-content: center; gap: 0; font-size: 0; }
+      .refresh-button svg { width: 18px; height: 18px; }
       .view-bar { align-items: stretch; flex-direction: column; gap: 0; }
       .view-tabs { width: 100%; justify-content: space-between; gap: 8px; }
       .view-tab { min-height: 50px; font-size: 14px; }
@@ -354,7 +362,7 @@
       .repo-summary { margin: 5px 0 0; font-size: 16px; line-height: 1.55; -webkit-line-clamp: 3; }
       .function-tag-list { margin: 7px 0 0; }
       .signal-row .delta { grid-area: delta; align-self: start; padding-top: 7px; font-size: 13px; }
-      .mobile-metrics { grid-area: metrics; display: grid; grid-template-columns: .85fr 1.15fr; gap: 15px; margin-top: 13px; padding: 12px 0 8px; border-top: 1px solid var(--line); }
+      .mobile-metrics { grid-area: metrics; display: grid; grid-template-columns: .85fr 1.15fr; gap: 15px; margin: 13px 0 0 -39px; padding: 12px 0 8px; border-top: 1px solid var(--line); }
       .mobile-metrics .language { font-size: 13px; }
       .stars-value { font-size: 16px; }
       .growth-value { font-size: 19px; }
@@ -371,7 +379,8 @@
       .empty-state { padding: 45px 18px; }
       .empty-state p { font-size: 15px; }
       .drawer { border-left: 0; }
-      .drawer-scroll { padding: 22px 18px 30px; }
+      .drawer-top { padding: 0 14px; }
+      .drawer-scroll { padding: 22px 14px 30px; }
       .drawer-repo h3 { font-size: 19px; }
       .drawer-actions { grid-template-columns: 1fr; }
       .drawer-action { min-height: 44px; }
