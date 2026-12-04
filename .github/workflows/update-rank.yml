@@ -2,7 +2,7 @@ name: Update GitHub rankings
 
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "0 1 * * *" # 09:00 UTC+8
   workflow_dispatch:
   push:
     branches: [main]
@@ -33,7 +33,7 @@ jobs:
       - name: Refresh rankings
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/fetch_rank.py
+        run: python3 scripts/fetch_rank.py --force
 
       - name: Commit refreshed data
         run: |
