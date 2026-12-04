@@ -167,7 +167,7 @@ flowchart LR
 │   ├── github-mark.png
 │   └── avatars/                # owner 头像缓存
 ├── .github/workflows/
-│   └── update-rank.yml         # 每小时更新 + 前端改动自动发布
+│   └── update-rank.yml         # 每天 09:00 刷新 + 前端改动自动发布
 ├── 避坑记录.md                  # 长期维护的问题档案
 ├── 技术方案.md                  # 架构与算法细节
 └── README.md
@@ -214,7 +214,7 @@ python3 -m unittest discover -s scripts -p 'test_*.py' -v
 
 `.github/workflows/update-rank.yml` 负责三件事：
 
-1. 每小时刷新榜单数据，提交 `data/`；
+1. 每天 09:00（UTC+8）强制刷新榜单数据，提交 `data/`；
 2. 前端文件变化时自动构建并发布；
 3. 手动触发 `Run workflow` 可立即发布。
 
