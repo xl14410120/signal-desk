@@ -9,6 +9,7 @@ on:
     paths:
       - 'design-demos/**'
       - 'scripts/build_pages.py'
+      - 'scripts/translate_summaries.py'
       - '.github/workflows/update-rank.yml'
 
 permissions:
@@ -34,6 +35,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/fetch_rank.py --force
+
+      - name: Refresh Chinese summaries
+        run: python3 scripts/translate_summaries.py --limit 120
 
       - name: Commit refreshed data
         run: |

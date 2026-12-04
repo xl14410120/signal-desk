@@ -76,7 +76,7 @@ def main() -> int:
             print(f"failed {name}: {exc}")
         time.sleep(1.2)
 
-    CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2) + "\n")
+    CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1) + "\n")
     for period in periods:
         path = DATA / f"{period}.json"
         if not path.exists():

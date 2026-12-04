@@ -237,8 +237,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "summaryIsTranslation": false,
+      "summaryZh": "一个用纯 Rust 重写的 1.2 MB 无头 Blender，面向 AI 智能体：提供 3D B-rep 建模引擎、CLI 和 MCP server。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -749,7 +749,7 @@
       "source": "trending",
       "sizeKb": 0,
       "summaryZh": "The only downloader you need. 下载器的集大成者。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "htmlRefreshError": "IncompleteRead(327680 bytes read)",
       "rankDelta": null,
       "presentPrevious": false,
@@ -821,7 +821,7 @@
         "生产可用"
       ],
       "summaryZh": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 7.6
     },
     {
@@ -924,7 +924,7 @@
       "sizeKb": 332895,
       "updatedAt": "2026-11-30",
       "summaryZh": "Star Ebony-Vinyl / dsh-our-free-model 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "htmlRefreshedAt": "2026-11-30T21:55:03+08:00",
       "rankDelta": -8,
       "presentPrevious": true,
@@ -1001,7 +1001,7 @@
       "source": "trending",
       "sizeKb": 0,
       "summaryZh": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "htmlRefreshedAt": "2026-11-30T21:55:25+08:00",
       "rankDelta": null,
       "presentPrevious": false,
@@ -1395,8 +1395,8 @@
       "statuses": [
         "新项目爆发"
       ],
-      "summaryZh": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "summaryIsTranslation": false,
+      "summaryZh": "在 Windows 桌面运行 macOS 应用，提供后台运行时和集成式应用窗口。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -1733,7 +1733,7 @@
       "source": "trending",
       "sizeKb": 0,
       "summaryZh": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "htmlRefreshedAt": "2026-11-30T21:55:57+08:00",
       "rankDelta": null,
       "presentPrevious": false,
@@ -1803,7 +1803,7 @@
         "生产可用"
       ],
       "summaryZh": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 100.0
     },
     {
@@ -1876,7 +1876,7 @@
         "生产可用"
       ],
       "summaryZh": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 8.1
     },
     {
@@ -3673,7 +3673,7 @@
         "生产可用"
       ],
       "summaryZh": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 7.7
     },
     {
@@ -3735,7 +3735,7 @@
         "生产可用"
       ],
       "summaryZh": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 8.1
     },
     {
@@ -3841,8 +3841,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
-      "summaryIsTranslation": false,
+      "summaryZh": "454 个 GLSL ES 3.00 程序化图形练习，面向 WebGL2，涵盖编织布料、动物毛发、冰川地形和大气光学；每项都包含着色器源码和渲染预览。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -3947,8 +3947,8 @@
       "statuses": [
         "新项目爆发"
       ],
-      "summaryZh": "VI patches for PS5",
-      "summaryIsTranslation": false,
+      "summaryZh": "面向 PS5 的 VI 补丁。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4150,7 +4150,7 @@
         "生产可用"
       ],
       "summaryZh": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 100.0
     },
     {
@@ -4196,8 +4196,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
-      "summaryIsTranslation": false,
+      "summaryZh": "jaxe：针对稳定帧节奏调校的 Xbox Series 兼容层，采用 GPL-3.0 许可。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4514,8 +4514,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "VILauncher: install, update and play community game projects. You bring your own game build.",
-      "summaryIsTranslation": false,
+      "summaryZh": "VILauncher：安装、更新并运行社区游戏项目；需要自行提供游戏构建。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4785,8 +4785,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
-      "summaryIsTranslation": false,
+      "summaryZh": "一个可直接替换 <img> 的 WebComponent，在设备端为任意照片加入景深和视差效果。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4887,7 +4887,7 @@
         "生产可用"
       ],
       "summaryZh": "去你妈的限速，百度网盘不限速下载！",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 100.0
     },
     {
@@ -5001,7 +5001,7 @@
         "生产可用"
       ],
       "summaryZh": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 7.5
     },
     {
@@ -5100,8 +5100,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Truss is a programming language designed for agent-written software",
-      "summaryIsTranslation": false,
+      "summaryZh": "Truss 是一门为智能体编写软件而设计的编程语言。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -5598,8 +5598,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-      "summaryIsTranslation": false,
+      "summaryZh": "在不运行模型的情况下检查 LLM 模型文件中的隐藏恶意软件和被投毒的聊天模板，并生成干净的 GGUF 文件副本。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -5645,8 +5645,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "summaryIsTranslation": false,
+      "summaryZh": "一个 3.26 亿参数的 decoder-only Transformer，使用单张 RTX 3060 Ti 从零在 64 亿 token 上训练完成，包含完整的预训练、SFT 和推理流程。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -5812,8 +5812,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
-      "summaryIsTranslation": false,
+      "summaryZh": "yoji 是一个简约的代理工作空间，将您需要的一切集中在一个地方，让您能够专注于重要事项。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -5859,8 +5859,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Honeypots that hack the hacking agent back",
-      "summaryIsTranslation": false,
+      "summaryZh": "能反向入侵黑客智能体的蜜罐。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -5915,8 +5915,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "Native desktop apps in Rust, rendered on the CPU.",
-      "summaryIsTranslation": false,
+      "summaryZh": "用 Rust 编写、在 CPU 上渲染的原生桌面应用。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     }
   ]

@@ -340,7 +340,7 @@
         "生产可用"
       ],
       "summaryZh": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 72.2
     },
     {
@@ -490,7 +490,7 @@
         "生产可用"
       ],
       "summaryZh": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 39.9
     },
     {
@@ -549,8 +549,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "summaryIsTranslation": false,
+      "summaryZh": "一个用纯 Rust 重写的 1.2 MB 无头 Blender，面向 AI 智能体：提供 3D B-rep 建模引擎、CLI 和 MCP server。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -608,7 +608,7 @@
         "生产可用"
       ],
       "summaryZh": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 52.4
     },
     {
@@ -1054,7 +1054,7 @@
         "生产可用"
       ],
       "summaryZh": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 42.6
     },
     {
@@ -1173,7 +1173,7 @@
         "生产可用"
       ],
       "summaryZh": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 41.6
     },
     {
@@ -1573,7 +1573,7 @@
         "生产可用"
       ],
       "summaryZh": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 7.6
     },
     {
@@ -1694,7 +1694,7 @@
       "source": "trending",
       "sizeKb": 0,
       "summaryZh": "The only downloader you need. 下载器的集大成者。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "htmlRefreshError": "IncompleteRead(327680 bytes read)",
       "rankDelta": 5,
       "presentPrevious": true,
@@ -1757,7 +1757,7 @@
       "sizeKb": 332895,
       "updatedAt": "2026-11-30",
       "summaryZh": "Star Ebony-Vinyl / dsh-our-free-model 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "htmlRefreshedAt": "2026-11-30T21:55:03+08:00",
       "rankDelta": 10,
       "presentPrevious": true,
@@ -1834,7 +1834,7 @@
       "source": "trending",
       "sizeKb": 0,
       "summaryZh": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "htmlRefreshedAt": "2026-11-30T21:55:25+08:00",
       "rankDelta": 4,
       "presentPrevious": true,
@@ -2056,7 +2056,7 @@
         "生产可用"
       ],
       "summaryZh": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 28.4
     },
     {
@@ -2167,8 +2167,8 @@
       "statuses": [
         "新项目爆发"
       ],
-      "summaryZh": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "summaryIsTranslation": false,
+      "summaryZh": "在 Windows 桌面运行 macOS 应用，提供后台运行时和集成式应用窗口。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -2357,7 +2357,7 @@
         "生产可用"
       ],
       "summaryZh": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 8.1
     },
     {
@@ -2618,7 +2618,7 @@
       "source": "trending",
       "sizeKb": 0,
       "summaryZh": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "htmlRefreshedAt": "2026-11-30T21:55:57+08:00",
       "rankDelta": 3,
       "presentPrevious": true,
@@ -2696,7 +2696,7 @@
         "生产可用"
       ],
       "summaryZh": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 26.9
     },
     {
@@ -4342,7 +4342,7 @@
         "生产可用"
       ],
       "summaryZh": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 7.4
     },
     {
@@ -4391,7 +4391,7 @@
         "生产可用"
       ],
       "summaryZh": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 100.0
     },
     {
@@ -4592,7 +4592,7 @@
         "生产可用"
       ],
       "summaryZh": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 6.7
     },
     {
@@ -5083,7 +5083,7 @@
         "生产可用"
       ],
       "summaryZh": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 15.8
     },
     {
@@ -5436,7 +5436,7 @@
         "生产可用"
       ],
       "summaryZh": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 6.5
     },
     {
@@ -5482,8 +5482,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "summaryIsTranslation": false,
+      "summaryZh": "一个 3.26 亿参数的 decoder-only Transformer，使用单张 RTX 3060 Ti 从零在 64 亿 token 上训练完成，包含完整的预训练、SFT 和推理流程。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -5902,8 +5902,8 @@
         "生产可用",
         "新手友好"
       ],
-      "summaryZh": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "summaryIsTranslation": false,
+      "summaryZh": "OpenVINO™ 是用于优化和部署 AI 推理的开源工具套件。",
+      "summaryIsTranslation": true,
       "growthPercent": 3.7,
       "rankDelta": 0,
       "functionTags": []

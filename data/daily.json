@@ -73,8 +73,8 @@
         "新项目爆发",
         "生产可用"
       ],
-      "summaryZh": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "summaryIsTranslation": false,
+      "summaryZh": "一个用纯 Rust 重写的 1.2 MB 无头 Blender，面向 AI 智能体：提供 3D B-rep 建模引擎、CLI 和 MCP server。",
+      "summaryIsTranslation": true,
       "growthPercent": 65.5
     },
     {
@@ -244,8 +244,8 @@
       "statuses": [
         "新项目爆发"
       ],
-      "summaryZh": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "summaryIsTranslation": false,
+      "summaryZh": "在 Windows 桌面运行 macOS 应用，提供后台运行时和集成式应用窗口。",
+      "summaryIsTranslation": true,
       "growthPercent": 49.7
     },
     {
@@ -506,7 +506,7 @@
       "source": "trending",
       "sizeKb": 0,
       "summaryZh": "The only downloader you need. 下载器的集大成者。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "htmlRefreshError": "IncompleteRead(327680 bytes read)",
       "rankDelta": 1,
       "presentPrevious": true,
@@ -749,7 +749,7 @@
       "source": "trending",
       "sizeKb": 0,
       "summaryZh": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "htmlRefreshedAt": "2026-11-30T21:55:25+08:00",
       "rankDelta": -1,
       "presentPrevious": true,
@@ -942,7 +942,7 @@
         "生产可用"
       ],
       "summaryZh": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 2.2
     },
     {
@@ -1061,7 +1061,7 @@
       "sizeKb": 332895,
       "updatedAt": "2026-11-30",
       "summaryZh": "Star Ebony-Vinyl / dsh-our-free-model 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "htmlRefreshedAt": "2026-11-30T21:55:03+08:00",
       "rankDelta": 2,
       "presentPrevious": true,
@@ -1118,7 +1118,7 @@
       "source": "trending",
       "sizeKb": 0,
       "summaryZh": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "htmlRefreshedAt": "2026-11-30T21:55:57+08:00",
       "rankDelta": -4,
       "presentPrevious": true,
@@ -1422,7 +1422,7 @@
         "生产可用"
       ],
       "summaryZh": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 1.2
     },
     {
@@ -1472,8 +1472,8 @@
       "statuses": [
         "生产可用"
       ],
-      "summaryZh": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
-      "summaryIsTranslation": false,
+      "summaryZh": "现代化 Windows 启动器：自动安装、更新、构建并启动 Xbox Series X|S（GDK）兼容层，内置实时移植进度跟踪。",
+      "summaryIsTranslation": true,
       "growthPercent": 35.7
     },
     {
@@ -1689,7 +1689,7 @@
         "生产可用"
       ],
       "summaryZh": "Google One 多商品订阅链路复现笔记：AI 可执行手册 + 踩坑清单",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 100.0
     },
     {
@@ -1877,8 +1877,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "Grand Theft Auto VI takes players to Leonida, a fictional state inspired by Florida, where sun-soaked coastlines meet crowded streets and a dangerous criminal underworld.",
-      "summaryIsTranslation": false,
+      "summaryZh": "《侠盗猎车手 VI》将玩家带到灵感来自佛罗里达的虚构州 Leonida：阳光海岸、拥挤街道与危险犯罪地下世界交织。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -2033,8 +2033,8 @@
       "statuses": [
         "生产可用"
       ],
-      "summaryZh": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-      "summaryIsTranslation": false,
+      "summaryZh": "Unlimited SVG Works：Trace On —— 将视觉世界投影为 SVG-Anything。",
+      "summaryIsTranslation": true,
       "growthPercent": 14.5
     },
     {
@@ -2170,8 +2170,8 @@
         "持续上升",
         "生产可用"
       ],
-      "summaryZh": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-      "summaryIsTranslation": false,
+      "summaryZh": "面向 Google Antigravity（CLI/桌面/IDE）的非侵入式 MCP 加速插件：在不影响原生界面或 diff 的情况下，减少 34% 的 LLM 轮次、31% 的 token 配额和 40% 的上传流量。",
+      "summaryIsTranslation": true,
       "growthPercent": 9.8
     },
     {
@@ -2235,8 +2235,8 @@
         "持续上升",
         "生产可用"
       ],
-      "summaryZh": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
-      "summaryIsTranslation": false,
+      "summaryZh": "用 Rust 重建你熟悉的 IDE：IntelliJ IDEA 风格键位、工具窗口和全局搜索，集成编辑器、代码智能、调试器、Git、终端、数据库与 HTTP 客户端，支持 60 多种语言。",
+      "summaryIsTranslation": true,
       "growthPercent": 2.8
     },
     {
@@ -2297,7 +2297,7 @@
         "生产可用"
       ],
       "summaryZh": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 2.3
     },
     {
@@ -2567,7 +2567,7 @@
         "生产可用"
       ],
       "summaryZh": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 4.3
     },
     {
@@ -2993,8 +2993,8 @@
       "statuses": [
         "生产可用"
       ],
-      "summaryZh": "WSA-Next: Android 15 for Windows Subsystem for Android (WSA) on Windows 11, built from AOSP with Google Play. One-click C++23 installer and updater, Bluetooth, Windows Hello as fingerprint, SIM, SMS and MMS from the PC's modem, root confirmed by Windows Hello (no Magisk), ARM64 apps via ndk_translation. Free, open source (MIT), signed releases.",
-      "summaryIsTranslation": false,
+      "summaryZh": "WSA-Next：在 Windows 11 的 Windows Subsystem for Android 上运行 Android 15，基于 AOSP 并内置 Google Play。提供一键 C++23 安装与更新、蓝牙、Windows Hello 指纹、SIM/短信/彩信，以及通过 Windows Hello 确认 root（无需 Magisk）和 ndk_translation 支持 ARM64 应用。免费开源（MIT），提供签名版。",
+      "summaryIsTranslation": true,
       "growthPercent": 31.9
     },
     {
@@ -3047,7 +3047,7 @@
         "生产可用"
       ],
       "summaryZh": "去你妈的限速，百度网盘不限速下载！",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 32.0
     },
     {
@@ -3232,8 +3232,8 @@
         "持续上升",
         "生产可用"
       ],
-      "summaryZh": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-      "summaryIsTranslation": false,
+      "summaryZh": "244 种像素画效果，每一种都是一小段代码；另附 Claude Code 技能，方便制作自己的效果。",
+      "summaryIsTranslation": true,
       "growthPercent": 2.3
     },
     {
@@ -3368,7 +3368,7 @@
         "生产可用"
       ],
       "summaryZh": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 5.5
     },
     {
@@ -3413,8 +3413,8 @@
       "statuses": [
         "生产可用"
       ],
-      "summaryZh": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
-      "summaryIsTranslation": false,
+      "summaryZh": "在 Linux 中作为可加载内核模块运行的 XNU，为 arm64 Linux 提供 macOS 兼容层。",
+      "summaryIsTranslation": true,
       "growthPercent": 4.3
     },
     {
@@ -3481,8 +3481,8 @@
         "持续上升",
         "生产可用"
       ],
-      "summaryZh": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "summaryIsTranslation": false,
+      "summaryZh": "Windows 和 macOS 上从不卡死的快速文件管理器：标签页、双栏、将压缩包作为文件夹浏览、Quick Look 风格预览。用 Rust 编写的资源管理器 / Finder 替代品。",
+      "summaryIsTranslation": true,
       "growthPercent": 6.9
     },
     {
@@ -3652,8 +3652,8 @@
         "持续上升",
         "生产可用"
       ],
-      "summaryZh": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-      "summaryIsTranslation": false,
+      "summaryZh": "快速、美观且绝不让你等待的 Windows 文件资源管理器，使用 Rust 与 GPUI 构建。",
+      "summaryIsTranslation": true,
       "growthPercent": 6.4
     },
     {
@@ -3699,8 +3699,8 @@
         "持续上升",
         "生产可用"
       ],
-      "summaryZh": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
-      "summaryIsTranslation": false,
+      "summaryZh": "编译为 WebAssembly 的真正 Linux 内核，不到一秒即可启动到 shell。",
+      "summaryIsTranslation": true,
       "growthPercent": 3.7
     },
     {
@@ -3770,7 +3770,7 @@
         "生产可用"
       ],
       "summaryZh": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 1.4
     },
     {
@@ -3960,8 +3960,8 @@
       "statuses": [
         "生产可用"
       ],
-      "summaryZh": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-      "summaryIsTranslation": false,
+      "summaryZh": "你的应用看起来像 AI 生成的？文森特·梵高都注意到了。这个智能体技能可发现并修复移动应用、Web 应用和网站中带有 AI 味的 UI 与 UX。",
+      "summaryIsTranslation": true,
       "growthPercent": 8.0
     },
     {
@@ -4076,8 +4076,8 @@
       "statuses": [
         "生产可用"
       ],
-      "summaryZh": "Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.",
-      "summaryIsTranslation": false,
+      "summaryZh": "设备原生基础模型：笔记本可跑 145B，手机可跑 35B。采用 Latent MoE、SSD 流式权重和提前预测负载的路由器，支持 Mac、iPhone、Android 和 Windows。",
+      "summaryIsTranslation": true,
       "growthPercent": 2.0
     },
     {
@@ -4137,8 +4137,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with offline pattern packs.",
-      "summaryIsTranslation": false,
+      "summaryZh": "Claude-BugHunter 的社区分支：用于漏洞挖掘和红队工作的 Claude Code 技能包，精简为 25 项核心技能，并附带离线模式包。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4195,8 +4195,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "Community fork of HyperFrames — the open-source AI video editor where you write HTML and render MP4, with a bundled portable Studio app, extra render presets and batch export.",
-      "summaryIsTranslation": false,
+      "summaryZh": "HyperFrames 的社区分支：编写 HTML 即可渲染 MP4 的开源 AI 视频编辑器，附带便携版 Studio、更多渲染预设和批量导出。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4252,8 +4252,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
-      "summaryIsTranslation": false,
+      "summaryZh": "kiri 的扩展社区分支：用 Rust 构建的快速增长开源智能体，新增更多提供方支持、记忆插件和 Windows 便携版。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4310,8 +4310,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
-      "summaryIsTranslation": false,
+      "summaryZh": "FreeLLMAPI 的社区分支：通过单一 OpenAI 兼容 /v1 端点聚合 87 家免费 LLM 提供方，每月 100 亿 token，并提供 Windows 便携服务端与安装器。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4369,8 +4369,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "Enhanced community fork of claude-mem — persistent memory across sessions for every AI coding agent, with local-only mode, encrypted stores and multi-agent memory scopes.",
-      "summaryIsTranslation": false,
+      "summaryZh": "claude-mem 的增强社区分支：为各类 AI 编程智能体提供跨会话持久记忆，支持仅本地模式、加密存储和多智能体记忆作用域。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4429,8 +4429,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.",
-      "summaryIsTranslation": false,
+      "summaryZh": "Orca 的社区分支：使用自己的订阅运行编码智能体集群（Claude Code、Codex、Grok、Agy），覆盖桌面、移动端和远程运行时。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4486,8 +4486,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "Enhanced community fork of LocalSend — cross-platform AirDrop-style file sharing over the local network, with folders-first transfers, send queues and a rebuilt portable Windows app.",
-      "summaryIsTranslation": false,
+      "summaryZh": "LocalSend 的增强社区分支：通过局域网进行跨平台 AirDrop 式文件分享，支持以文件夹优先的传输、发送队列和重建的 Windows 便携应用。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4648,8 +4648,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "Community fork of VIctory — the Xbox Series compatibility layer that runs your own game dumps natively on PC. Extra GPU paths, wider controller support and portable builds.",
-      "summaryIsTranslation": false,
+      "summaryZh": "VIctory 的社区分支：在 PC 上原生运行自有游戏转储的 Xbox Series 兼容层，新增更多 GPU 路径、更广泛的控制器支持和便携构建。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4708,8 +4708,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK and a portable Windows companion.",
-      "summaryIsTranslation": false,
+      "summaryZh": "phonebox 的社区分支：把旧安卓手机变成 Windows、Linux 和 macOS 的桌面面板与触控控制台，新增小组件、插件 SDK 和 Windows 便携配套应用。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4767,8 +4767,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "Community fork of portwatch-vi — daily tracking of GTA VI PC recompilation and emulation efforts, shipped as a portable desktop tracker with offline cache and release notifications.",
-      "summaryIsTranslation": false,
+      "summaryZh": "portwatch-vi 的社区分支：每日跟踪 GTA VI 在 PC 上的重编译与模拟进展，提供桌面便携追踪器、离线缓存和发布通知。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4821,8 +4821,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "Community fork of RustyFiles — a fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders and Quick Look-style previews, with a plugin system and portable build.",
-      "summaryIsTranslation": false,
+      "summaryZh": "RustyFiles 的社区分支：Windows 和 macOS 上从不卡死的快速文件管理器，支持标签页、双栏、压缩包即文件夹和 Quick Look 风格预览，并新增插件系统与便携构建。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4880,8 +4880,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "Extended community fork of t3code — control Claude Code, Codex and other coding agents from any computer or phone, with extra profiles, themes and automation.",
-      "summaryIsTranslation": false,
+      "summaryZh": "t3code 的扩展社区分支：可从任意电脑或手机控制 Claude Code、Codex 等编码智能体，新增配置档、主题和自动化能力。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -4939,8 +4939,8 @@
       "statuses": [
         "观察"
       ],
-      "summaryZh": "Community fork of VoiceStudio — the fully-local, open-source ElevenLabs alternative: voice cloning, dubbing, transcription and audiobooks in 646 languages, packaged as a portable Windows app with bundled models.",
-      "summaryIsTranslation": false,
+      "summaryZh": "VoiceStudio 的社区分支：完全本地、开源的 ElevenLabs 替代方案，支持 646 种语言的语音克隆、配音、转录和有声书制作，并打包为内置模型的 Windows 便携应用。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -5326,7 +5326,7 @@
         "生产可用"
       ],
       "summaryZh": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 9.2
     },
     {
@@ -5457,8 +5457,8 @@
       "statuses": [
         "生产可用"
       ],
-      "summaryZh": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-      "summaryIsTranslation": false,
+      "summaryZh": "在 GitHub 免费 runner 上并行运行 20 台不同手机上的 20 个 AI 测试员：让 Claude Code 智能体操作 iOS 模拟器和 Android 模拟器，发现流程中断、翻译、布局和辅助功能问题。",
+      "summaryIsTranslation": true,
       "growthPercent": 5.2
     },
     {
@@ -5515,8 +5515,8 @@
       "statuses": [
         "生产可用"
       ],
-      "summaryZh": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
-      "summaryIsTranslation": false,
+      "summaryZh": "用 ncnn 实现的 MiniMax-H3，可根据文本、关键帧或多模态参考生成视频与立体声音频。",
+      "summaryIsTranslation": true,
       "growthPercent": 10.7
     },
     {
@@ -5563,7 +5563,7 @@
         "生产可用"
       ],
       "summaryZh": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 3.1
     },
     {
@@ -5620,8 +5620,8 @@
         "持续上升",
         "生产可用"
       ],
-      "summaryZh": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
-      "summaryIsTranslation": false,
+      "summaryZh": "为 Antigravity 打造的光学界面、阻尼弹簧动效、512K 浅水波样本瓶、像素吉祥物和双模式思维套件（GPL-3.0）。",
+      "summaryIsTranslation": true,
       "growthPercent": 3.6
     },
     {
@@ -5771,8 +5771,8 @@
       "statuses": [
         "生产可用"
       ],
-      "summaryZh": "Solana Qubit payment backend, protected vault programs, and client SDK.",
-      "summaryIsTranslation": false,
+      "summaryZh": "Solana Qubit 支付后端、受保护金库程序以及客户端 SDK。",
+      "summaryIsTranslation": true,
       "growthPercent": 100.0
     },
     {
@@ -5820,7 +5820,7 @@
         "生产可用"
       ],
       "summaryZh": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 13.2
     },
     {
@@ -5921,7 +5921,7 @@
         "生产可用"
       ],
       "summaryZh": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
-      "summaryIsTranslation": true,
+      "summaryIsTranslation": false,
       "growthPercent": 1.4
     }
   ]
