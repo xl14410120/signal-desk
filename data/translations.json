@@ -329,5 +329,15 @@
  "ggml-org/llama.cpp": "C/C++ 中的 LLM 推理",
  "ArnasDon/wacrm": "适用于 WhatsApp 的自托管 CRM 模板——共享收件箱、联系人、销售管道、群发消息和无代码自动化。分叉、品牌化、托管。",
  "ibelick/skills": "与代理商合作开展业务。",
- "yc-software/qm": "适用于团队的多玩家客服代表工具"
+ "yc-software/qm": "适用于团队的多玩家客服代表工具",
+ "RinDig/icm-architect": "代理技能：将任何流程、想法或问题设计成 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重构为一个工作区",
+ "HKUDS/Game-Anything": "Game-Anything：玩游戏。学任何东西",
+ "atomsprout/vphone-windows": "在 x86-64 Windows 上以窗口化应用程序的形式运行完整的 iOS：在 QEMU 上模拟的虚拟 iPhone，通过 Vulkan 进行 GPU 渲染。",
+ "google-deepmind/formal-papers": "Lean 4 中经过机器检查的数学和计算机科学形式化表达的开放集合",
+ "jundot/omlx": "适用于 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——从 macOS 菜单栏进行管理",
+ "jesdga95/basalt": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+ "nvdriver/nvdriver-windows": "官方非官方 NVIDIA Windows 驱动程序 — 100% Rust 编写、无污染、开源的驱动程序，适用于 CUDA、桌面和游戏，基于 nvdriver 构建",
+ "danielwh2/sprite-stacking": "Agent 技能：将四个像素艺术视图转换为可以旋转的伪 3D 精灵。可与 Claude Code、Codex、Cursor、OpenCode、Gemini CLI、Pi 配合使用。",
+ "d3xvn/pawn": "一种 0.94M 参数的国际象棋变压器，无需搜索即可下棋：在 DeepMind 的棋局基准测试中得分 74.6%",
+ "larpcity/larp": "larp（CNF 版本）- GPL-3.0 或更高版本 Xbox 系列至 Windows D3D12 兼容层源代码（提交 1c2a608）。不包含游戏文件、代码或资源。"
 }
