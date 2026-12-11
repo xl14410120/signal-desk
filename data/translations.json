@@ -408,5 +408,21 @@
  "free-hwid-spoofer-2026/hwid-spoofer-cs2-dota2-rust-valorant-apexlegends-robrun-fortnite-warzone-callofduty-pubg": "下载适用于 Windows 10 和 11 的 HWID Spoofer 2026 完整版 – 免费硬件 ID 管理工具",
  "Jaciezyt/bot-avatar": "一个平面角色头像，其头部和眼睛会转向光标（2.5D，WebGL）",
  "MiniMax-AI/minimax-code": "MiniMax Code：在成本和注意力受限的情况下提供智能",
- "suyash-singh101/fast-dpdfnet": "对于 Ceva-IP/DPDFNet 实时语音增强，CPU 使用率最多可降低 82%-84%（速度提升 5.6 倍至 6.4 倍），模型大小可缩小 67%"
+ "suyash-singh101/fast-dpdfnet": "对于 Ceva-IP/DPDFNet 实时语音增强，CPU 使用率最多可降低 82%-84%（速度提升 5.6 倍至 6.4 倍），模型大小可缩小 67%",
+ "skuza-oss/vodka": "VODKA — 由 skuza 开发的高性能 Windows D3D12 Xbox Series 兼容层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9",
+ "koala73/worldmonitor": "开源实时全球情报仪表板、REST API 和 MCP 服务器——实时地缘政治、冲突、航运瓶颈、市场和国家风险。",
+ "xtool-org/xtool": "跨平台 Xcode 替代品。在 Linux、Windows、macOS 上使用 SwiftPM 构建和部署 iOS 应用。",
+ "Covex-Code/covex-neuron": "基于 vLLM 构建的、专为性能而设计的生产级 LLM 推理引擎和 NKI 内核栈，适用于 AWS Trainium。",
+ "Jaksenc/icon-design": "适用于 Claude Code、Codex 和 Cursor 的图标技能。与您的应用图标相匹配，或从头开始绘制清晰的自定义图标集。",
+ "clipy-recorder/clipy": "开源、原生支持 AI 的屏幕录制工具。录制您的屏幕和语音；Claude Code、Codex 和 Cursor 等 AI 代理将获取转录文本、关键时刻和屏幕截图。",
+ "forcedotcom/sf-skills": "Salesforce 精选的用于构建应用程序的代理技能合集。针对 Agentforce Vibes 进行了优化，兼容所有 AI 工具。",
+ "CustodianSpire/Lossless-Scaling-2026": "Lossless Scaling是一款多功能应用程序，可无损地调整图像和视频的大小，支持多种格式和算法，同时确保在任何……",
+ "Jonnyhlkw/muse-xkit": "面向 AI 代理的免费、免登录 X 工具包：阅读帖子和评论，以 5 种语言搜索 X，跟踪趋势和热门榜单。无需 API 密钥，无需 Cookie — 仅使用 Python 标准库。",
+ "Droid-Deck/DroidDeck": "DroidDeck 将 SteamOS 体验带到 Android 上",
+ "anomalyco/rune": "Rune：原生UI框架",
+ "51bodila/all-uncensored-ai": "您自己的不受审查的 AI，在您的电脑或手机上运行。一条命令即可检查您的设备，选择排名最高的模型，并在Ollama中安装和调优。免费、离线、私密。",
+ "dmtrKovalenko/fframes": "赞助商 Star dmtrKovalenko / fframes 程序化视频渲染框架，真正快速",
+ "anshpay/simbox": "在 Linux 上以接近原生速度运行苹果生态系统，包括零虚拟机 iOS/iPadOS/watchOS/tvOS 27.2 模拟器、无需 Mac 的 SwiftUI/XCTest 开发以及 316 毫秒即时唤醒的 macOS KVM。",
+ "RitOnchain/awesome-free-ai-apis": "精心策划的各种免费AI API工厂：89家经过验证的提供商、458个免费模型以及每月多达200,000次免费请求。",
+ "anomalyco/tear": "确定性模拟和基于模型的测试。验证您的代码。"
 }
