@@ -424,5 +424,11 @@
  "dmtrKovalenko/fframes": "赞助商 Star dmtrKovalenko / fframes 程序化视频渲染框架，真正快速",
  "anshpay/simbox": "在 Linux 上以接近原生速度运行苹果生态系统，包括零虚拟机 iOS/iPadOS/watchOS/tvOS 27.2 模拟器、无需 Mac 的 SwiftUI/XCTest 开发以及 316 毫秒即时唤醒的 macOS KVM。",
  "RitOnchain/awesome-free-ai-apis": "精心策划的各种免费AI API工厂：89家经过验证的提供商、458个免费模型以及每月多达200,000次免费请求。",
- "anomalyco/tear": "确定性模拟和基于模型的测试。验证您的代码。"
+ "anomalyco/tear": "确定性模拟和基于模型的测试。验证您的代码。",
+ "ACE-Music/ACE-Music-V1-Flash": "ACE Music V1 Flash：在您自己的电脑上将文本转换为完整歌曲，流式传输速度比歌曲播放速度更快。一个循环 2B 语言模型、一个 DiT 和一个适用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。",
+ "51bodila/awesome-chatgpt-trading": "一个代码库中的两条路径：从零开始学习量化交易，或立即与由人工智能交易代理（Vibe-Trading、TradingAgents、OpenAI Agents SDK）和GPT-6.3 Astra组成的团队一起交易，作为……",
+ "anomalyco/blood": "一种安全的系统编程语言，具有零不安全、类型化效果、值语义和自托管编译器。",
+ "petergpt/cpp-3d-styles": "探索630种动画风格，找到一种外观，并将可用的C++代码适配到新场景中。",
+ "matedor159/almacen-mvp": "MVP Labs 的 Windows 版仓库管理系统。库存、移动、凭证和 Excel，可免费本地使用。",
+ "weave-os/router": "用于代理系统的模型路由器。在不到 50 毫秒的时间内将每个提示路由到正确的模型。只需更改端点，即可将成本降低40-70%。"
 }
