@@ -454,5 +454,19 @@
  "ShintoKosei/Opusetta": "适用于 Android 的 LSPosed（API 102）设备区域和环境防护模块",
  "copymuse/iReloc": "iOS 配件级位置模拟器（虚拟配件 GPS）",
  "nvdriver/nvdriver": "适用于 NVIDIA GPU（Maxwell 至 Blackwell）的无尘室 Rust Linux 内核驱动程序，具有原装 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性",
- "warpdotdev/open-factory-spec": "Open Factory Spec 是一种用于构建软件工厂的开放式声明性规范。"
+ "warpdotdev/open-factory-spec": "Open Factory Spec 是一种用于构建软件工厂的开放式声明性规范。",
+ "walidboulanouar/freefall": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。",
+ "doorlessai/explainer-video": "使用纯粹的 Three.js 和 Canvas 代码重现 100 多个热门 YouTube 3D 和动画频道的视觉风格（Vox、Kurzgesagt、Fern、3Blue1Brown 等）—— AI 视频成本为 0 美元。适用于……的技能",
+ "danieldaeschle/rusty-teams": "一款快速的本地 Microsoft Teams 聊天客户端。",
+ "future-agi/omega": "新一代开源框架，适用于长期运行、自我改进的自主人工智能代理和代理团队（Apache-2.0）",
+ "icodehq/icode-dive": "OpenAI Skydive 的开源替代方案：本地优先、跨平台的计算机使用运行时（早期开发）。",
+ "11charts/11charts-app": "免费的加密货币订单流终端。足迹、δ集群、CVD、TPO、DOM、TICK重播。Windows和macOS。",
+ "openai/plugins": "OpenAI 插件",
+ "current/matter": "从任何电脑或手机控制Claude Code、Codex等工具的最佳方式",
+ "BraDeep-AI/AI-HotStuff": "您的首选 AI 生成器，用于生成热门照片、逼真视频和不受限制的创意。数百万用户都在使用，他们希望获得真正感觉真实的内容。领取您的免费积分并试用……",
+ "CircleWarden/jenny-mod-redesigned": "专为 Minecraft Forge 重新设计的 Jenny 模组中心。全新用户界面、改进的 AI 以及适用于 1.18 - 1.21.11 的工作文件。",
+ "storytold/pdfcraft": "PdfCraft：一款完全使用 Rust 语言从头编写的开源 PDF 阅读器和编辑器",
+ "EschatiaLabs/localdive": "OpenAI Skydive 的开源替代方案：在您的计算机上使用音频计算机，适用于 Mac、Windows 和 Linux。与您的电脑交谈。决策模型选择每个操作……",
+ "google-gemini/demolab": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
+ "flectar/mail": "从零开始打造，追求极致速度。Flectar Mail 提供原生性能、即时启动，并在空闲时占用约 20 MB 的专用内存。"
 }
