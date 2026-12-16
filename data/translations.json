@@ -468,5 +468,11 @@
  "storytold/pdfcraft": "PdfCraft：一款完全使用 Rust 语言从头编写的开源 PDF 阅读器和编辑器",
  "EschatiaLabs/localdive": "OpenAI Skydive 的开源替代方案：在您的计算机上使用音频计算机，适用于 Mac、Windows 和 Linux。与您的电脑交谈。决策模型选择每个操作……",
  "google-gemini/demolab": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
- "flectar/mail": "从零开始打造，追求极致速度。Flectar Mail 提供原生性能、即时启动，并在空闲时占用约 20 MB 的专用内存。"
+ "flectar/mail": "从零开始打造，追求极致速度。Flectar Mail 提供原生性能、即时启动，并在空闲时占用约 20 MB 的专用内存。",
+ "Zaneris/passenger": "一款基于Avalonia构建的C#和.NET开源IDE，适用于Windows、macOS和Linux：一款由Roslyn驱动的编辑器，自带支持热重载的调试器、CPU和内存分析器、XAML……",
+ "geohot0199/JEPA": "这就是您需要的。",
+ "gogoymh/ontology-anything": "将任何数据（文本、PDF、Office、HWP、图像、音频、视频）转换为具有出处的经过验证的、基于模式的本体——无状态Rust CLI、HTTP和gRPC引擎。",
+ "anomalyco/baku": "以代理为先的无头Blender：暖守护进程、CLI + MCP、JavaScript中的bpy API（Psychoscript，非Python）",
+ "LadybirdBrowser/ladybird": "Star LadybirdBrowser / ladybird 真正独立的网络浏览器",
+ "saadkamal/opensky": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 最佳开源替代品。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和……离线运行。"
 }
