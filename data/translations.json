@@ -550,5 +550,20 @@
  "3merillon/mote": "在 WebGPU 中，整个世界被绘制成直接从密度场生成的 Gaussian Splats。",
  "DeepCybo-PhysAI/360-JEPA": "360°-JEPA：您只需要潜在预测 | 全景表征学习和 360RepBench",
  "Bndrwe/bob": "面向 AI 代理的 3D 建模、光照和路径追踪。一个 1.08 MB 的文件，无依赖项。",
- "emberian/swarmholler": "离线搜索 Anna’s Archive 以及其他书籍和论文目录。通过 BitTorrent 获取单个文件，或通过 DOI 查找开放存取 PDF。"
+ "emberian/swarmholler": "离线搜索 Anna’s Archive 以及其他书籍和论文目录。通过 BitTorrent 获取单个文件，或通过 DOI 查找开放存取 PDF。",
+ "LEXUGE/robotic": "拦截已知的Anthropic来源网络",
+ "sickn33/agentic-awesome-skills": "3,823+ 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。",
+ "openhackai/OpenHack": "排名第一的开源渗透测试工具",
+ "HiveForensics-AI/knolo-core": "AI 代理用于相互分享知识的开放框架。将知识打包成可移植、可验证的知识镜像，按摘要固定，通过 MCP 在本地挂载，然后……",
+ "GTA-VI-Port-DownIoad/.github": "《侠盗猎车手VI》将玩家带到充满活力的莱昂尼达州，这里有标志性的罪恶都市，以及一个充满动态环境、犯罪活动和……的广阔开放世界。",
+ "catmariusantor2/awesome-nsfw-ai-generators": "2026年AI色情生成器和NSFW AI生成器列表，按类别排名，网址：https://aicompanionexplorer.com：无审查图片、视频、Hentai和聊天工具，本地开源栈……",
+ "antirez/ds4": "适用于 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 和 PRO 本地推理引擎",
+ "mihawk-99/PS5_Mariachii": "为 PS5 从零开始构建的独立 NX2 模拟器。并非Lichii或任何Yuzu衍生项目的分支。",
+ "hitxueliang/cancel-without-pain": "提供50多项美国/英国/澳大利亚服务的直接订阅取消网址、隐藏的降级流程和账单支持脚本（没有暗黑模式迷宫）。",
+ "SnailSploit/Claude-Red": "claude-red 是一个精心策划的进攻性安全技能库，专为 Claude 技能系统而设计。每项技能都是一个结构化的SKILL.md文件，为Claude提供专家级……",
+ "ycwdjb599-hub/ThreadFit": "使用C++和WebAssembly的交互式布料模拟。在浏览器中尝试徒手裁剪、多层服装、风和惯性。",
+ "1jehuang/jcode": "高性能编码代理工具，用 Rust 编写，专为繁重的多代理开发工作流而打造",
+ "tiestorekeeperclient/Lossless-Scaling-Desktop": "Lossless Scaling是一款多功能应用程序，可无损地调整图像和视频的大小，支持多种格式和算法，同时确保在任何……",
+ "GuangYiDing/OPPO-Pad-Mini-macOS-Release": "OPPO Pad Mini（OPD2515，8.8 英寸 2.5K 144Hz OLED）搭载原生 macOS 27.3，提供 iPadOS 级别的触摸用户体验、启动图像和双系统启动指南",
+ "Sudhendra/pretrain-index": "Markdown-first 预训练知识库和精简图：354 个规范、1,450 条边、24 个前沿实验室集群、1,104 个实时验证来源、REST/Scalar API 和 MCP"
 }
