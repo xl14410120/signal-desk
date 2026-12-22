@@ -565,5 +565,20 @@
  "1jehuang/jcode": "高性能编码代理工具，用 Rust 编写，专为繁重的多代理开发工作流而打造",
  "tiestorekeeperclient/Lossless-Scaling-Desktop": "Lossless Scaling是一款多功能应用程序，可无损地调整图像和视频的大小，支持多种格式和算法，同时确保在任何……",
  "GuangYiDing/OPPO-Pad-Mini-macOS-Release": "OPPO Pad Mini（OPD2515，8.8 英寸 2.5K 144Hz OLED）搭载原生 macOS 27.3，提供 iPadOS 级别的触摸用户体验、启动图像和双系统启动指南",
- "Sudhendra/pretrain-index": "Markdown-first 预训练知识库和精简图：354 个规范、1,450 条边、24 个前沿实验室集群、1,104 个实时验证来源、REST/Scalar API 和 MCP"
+ "Sudhendra/pretrain-index": "Markdown-first 预训练知识库和精简图：354 个规范、1,450 条边、24 个前沿实验室集群、1,104 个实时验证来源、REST/Scalar API 和 MCP",
+ "julianpatrick73/Anime-AI-Image-Video-Generator": "动漫 AI 图片和视频生成器：创建动漫角色，与他们聊天，直接在浏览器中获得动漫风格的图片。这不是流媒体网站。18+。快来试试……",
+ "jasersandi/AI-Girlfriend-Photo-Video-Generator": "AI女友照片和视频生成器：创建您自己的AI女友或男友，与他们聊天，并要求他们提供定制照片和短视频。写实或动漫风格，无审查，仅限18岁以上。开始……",
+ "whstudio123/ChipCell": "基于 ESP32-S31 的单芯片 LTE 基站。一个微控制器对测试 SIM 卡进行身份验证，并通过 4G 网络向手机提供网页。已在屏蔽环境中对 iPhone 16 和 vivo S17t 进行测试……",
+ "stencil-hq/tern": "⌥ 终端，已连接工作区。由 Stencil Labs 构建。",
+ "NVIDIA/garak": "LLM 漏洞扫描器",
+ "deepseek-ai/3FS": "点赞 deepseek-ai / 3FS 一款高性能分布式文件系统，旨在应对人工智能训练和推理工作负载的挑战。",
+ "aliumutidiz/frame-rust": "基于 Rust 的轻量级 Windows 10/11 动态壁纸引擎——支持 Wallpaper Engine 场景、Live2D（Cubism 3/4/5）、视频、网页和应用程序，内存/显卡占用低。",
+ "HKUDS/Vibe-Trading": "“Vibe-Trading：您的个人交易代理”",
+ "cicinauramaya/NemesIIS-Mitigation": "用于保护 Microsoft IIS 和 ASP.NET 服务器免受 NemesIIS (CVE-2026-142748) RCE 漏洞影响的自动化缓解、加固和修复工具。",
+ "codejunkie99/zerochrome": "Rattle 中的实验性零浏览器程序化视频引擎：337 KB ELF，150.65 fps 纯引擎（比 Remotion 快 30.6 倍），47.83 ms 1080p 静止帧，9.25 MiB RAM，502/502 AnTT 证明。",
+ "facebookresearch/DeFormer": "音乐源分离",
+ "ktiays/UiUi": "UIKit 风格的跨平台 C++20 UI 框架，包含视图、控件、导航、手势、弹簧动画和玻璃材质，适用于 iOS、macOS、Android 和 Web",
+ "SaveRift/ViceExchange": "XenoRift 推出的 ViceExchange · 适用于 PS5 和 Xbox X|S 的免费《GTA VI》剧情存档编辑器。探索各种应用，或在浏览器沙盒中自行构建。",
+ "madriztra/Madify": "适用于 Windows 10 和 11 的轻量级网页浏览器，使用 Rust 编写。小于 1 MB，提供 12 款主题、加密 DNS、广告拦截和自动关闭的隐私标签页。",
+ "adhikary97/RingScope": "通过蓝牙连接Oura Ring 4的本地优先iOS仪表板"
 }
