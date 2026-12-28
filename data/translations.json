@@ -659,5 +659,20 @@
  "mlflow/mlflow": "面向代理、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各种规模的团队都能够调试、评估、监控和优化生产级 AI……",
  "agegr/pi-web": "Pi 编码代理的 Web UI",
  "arezoumarita2-spec/ai-image-video-generators-no-filter": "按质量、一致性和每项结果的成本比较 AI 图像和视频生成器。访问 https://aicompanionexplorer.com，探索各种工具并阅读完整评测。",
- "Jakubantalik/transitions.dev": "UI Motion Agent 是一个包含 66 多种精心设计的转场效果的库，这些效果适合您的工作流程。"
+ "Jakubantalik/transitions.dev": "UI Motion Agent 是一个包含 66 多种精心设计的转场效果的库，这些效果适合您的工作流程。",
+ "opendatalab/MinerU": "将 PDF 和 Office 文档等复杂文档转换为 LLM 适用的 Markdown/JSON 格式，供您的 Agentic 工作流使用。",
+ "sergebulaev/linkedin-skills": "适用于 LinkedIn 的 Claude 技能。12 项 Claude Code 和 Codex 技能，可用于撰写像人写的 LinkedIn 文章、撰写引人注目的评论、分析您的动态，以及构建发布……",
+ "Ping-2o/lara-f2": "Lara 定制工具箱已移植到 ANE 内核读写漏洞利用中。",
+ "AlbionDevTeam/albion-security-disclosure": "《Albion Online》安全漏洞报告指南，包括负责任的披露、技术文档、AI辅助研究透明度和提交……",
+ "ashhart/Orbit": "用于管理车队的iOS应用。",
+ "xirtus/Mapsynth": "从数学角度看更佳的纹理",
+ "DoneitP1/DepBisect": "在可重现的干净Python环境中，找到导致测试失败的依赖项更新组合。",
+ "SawellApp/Daily-H1B-Sponsorship-Positions-2027": "美国 H-1B 工作机会 · 113 个职位招聘信息提及担保，285 个职位招聘信息仅列出雇主历史记录。2026年12月27日快照。",
+ "EddizEge/nobody": "一个不存在的人，在您的浏览器中实时绘制。捏他的脸颊，泼他一身水，让他下雪，或者把他从8岁拖到90岁。TypeScript、WebGPU 和 Web Audio：没有图像文件，没有 3D……",
+ "NVIDIA/warp": "一个用于 GPU 加速模拟、机器人和机器学习的 Python 框架。",
+ "yushui2022/Moltskin-Browser": "基于已修补的Chromium构建的开源反检测指纹浏览器——为AI代理（Claude、GPT/Codex、Antigravity和MCP）提供隔离的配置文件、代理和本地运行时。",
+ "samyin999/busy-clawd": "Claude桌面应用消息框中的一个小Clawd，会模仿Claude的动作",
+ "deepopen-com/daacoo": "基于 Arduino ESP32 的实时语音 AI，搭载 100 多种模型，配备安全 WebSocket 和边缘函数，适用于 AI 玩具、陪伴机器人和设备",
+ "openai/whisper": "通过大规模弱监督实现稳健的语音识别",
+ "canaone-ca/canada-one": "探索九款适用于加拿大生活的迷你应用程序，提供有关公共交通、天气和本地服务的英语和俄语指南。"
 }
