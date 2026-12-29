@@ -674,5 +674,21 @@
  "samyin999/busy-clawd": "Claude桌面应用消息框中的一个小Clawd，会模仿Claude的动作",
  "deepopen-com/daacoo": "基于 Arduino ESP32 的实时语音 AI，搭载 100 多种模型，配备安全 WebSocket 和边缘函数，适用于 AI 玩具、陪伴机器人和设备",
  "openai/whisper": "通过大规模弱监督实现稳健的语音识别",
- "canaone-ca/canada-one": "探索九款适用于加拿大生活的迷你应用程序，提供有关公共交通、天气和本地服务的英语和俄语指南。"
+ "canaone-ca/canada-one": "探索九款适用于加拿大生活的迷你应用程序，提供有关公共交通、天气和本地服务的英语和俄语指南。",
+ "Lavenderbytreat/Lossless-Scaling-Desktop": "Lossless Scaling是一款多功能应用程序，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在任何……",
+ "zhinea/tinydroid": "一个完整的Android模拟器，仅需50 MB的RAM。在 Windows、Linux 和浏览器上，无需虚拟机，即可在一个进程中运行 Android 11 应用。",
+ "lusor-ai/lusor": "让客服代表使用移动设备。在云端大规模部署真实的 iPhone 和安卓设备。",
+ "NarYuki/Droidmony": "HarmonyOS 作为一款普通应用在 arm64 Android 手机上运行：无需虚拟机，无需 Root",
+ "farrashaykar/not-just-x": "适用于各种媒介的防生硬和人性化技能，提供英语、印尼语和普通话（测试版）版本。检测机器生成的习惯，保留事实和语气。无需前沿模型。",
+ "SandAI-org/MAGI-2": "MAGI-2 的推理代码，这是一种开放权重音视频生成模型（T2V、I2V、R2V）",
+ "kathaleenprahm/Disk-sentinel-cli": "轻量级跨平台 CLI 磁盘健康和 S.M.A.R.T. 监控工具，可监控 SSD/NVMe 磨损水平、温度异常并预测驱动器故障。",
+ "kathaleenprahm/Local-grammar-guard": "以隐私为先的 100% 离线桌面语法、拼写和文风检查 CLI——Grammarly Desktop 的零云端替代方案。",
+ "kathaleenprahm/Sentinel-edr-lite": "适用于Windows的轻量级行为端点检测与响应（EDR）代理，可实时监控可疑进程执行、LOLBin和编码PowerShell攻击。",
+ "every-app/openhawk": "这款 PostHog 替代产品便宜 10 倍，自托管的便捷性高 10 倍，并且 100% 开源。",
+ "AgentlyLabs/OpenFactory": "AI工厂的开放标准，在您已付费的AI套餐上运行。在一个终端中连接 Claude Code、Codex、Grok 等：一个 AI 进行构建，另一个进行审核，而您……",
+ "devzeroo/PacketTriage": "通过 PCAP 查看您的网络存在哪些问题。超过 300 个用于故障排除和 DFIR 的特征码、根本原因、调查图、流量世界地图、资产……",
+ "LayoutXML/Umber-Finch-check": "检查您的计算机上是否运行了 Claude Desktop 的隐藏设备检查，以及是否安装了该软件",
+ "Wan-Video/Wan2.2": "Star Wan-Video / Wan2.2 Wan：开放式先进大规模视频生成模型",
+ "elsyegvirre/Clipboard-crypto-guard": "实时 Windows 剪贴板安全监视器，可检测并阻止加密剪贴板恶意软件和未经授权的剪贴板劫持。",
+ "nocmtriosmith-h1/hoat-hinh-2.5d-blender": "2.5D 动画场景：3D 背景中的平面角色，使用 Blender 和 Python 制作"
 }
