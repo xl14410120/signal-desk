@@ -690,5 +690,21 @@
  "LayoutXML/Umber-Finch-check": "检查您的计算机上是否运行了 Claude Desktop 的隐藏设备检查，以及是否安装了该软件",
  "Wan-Video/Wan2.2": "Star Wan-Video / Wan2.2 Wan：开放式先进大规模视频生成模型",
  "elsyegvirre/Clipboard-crypto-guard": "实时 Windows 剪贴板安全监视器，可检测并阻止加密剪贴板恶意软件和未经授权的剪贴板劫持。",
- "nocmtriosmith-h1/hoat-hinh-2.5d-blender": "2.5D 动画场景：3D 背景中的平面角色，使用 Blender 和 Python 制作"
+ "nocmtriosmith-h1/hoat-hinh-2.5d-blender": "2.5D 动画场景：3D 背景中的平面角色，使用 Blender 和 Python 制作",
+ "andrew-babo/gflow4ai": "GFlow for AI Agents — 一款免费的开源Windows工作室，让Claude、ChatGPT、Cursor或任何MCP/REST代理使用您自己的Google Flow账户创建图像和视频。",
+ "FogTsuchikage/Lossless-Scaling-Desktop": "Lossless Scaling是一款多功能应用程序，用于在不损失质量的情况下调整图像和视频的大小，支持多种格式和算法，同时确保在任何……",
+ "DEEIX-AI/Winc": "winc 是一款桌面编辑器，使用 Rust 和我们自己的 UI 工具包 CPUI 构建。它大约在十分之一秒内启动，即使打开大文件也能保持轻快，并对每次按键都作出响应……",
+ "WindySha/WinDroid": "在 Android 上原生运行未修改的 Windows 10 Mobile (ARM64)，就在一个普通的应用程序中。无需 Root，无需虚拟机。",
+ "anomalyco/switchblade": "一款原生键盘启动器，适用于 macOS、Windows 和 Linux，使用 Blood 编写。",
+ "AliSharjeell/BUADive": "使用 Rust 构建的超快计算机使用代理。在它工作时说话。在任务进行中改变主意",
+ "s-kris/transfuse": "适用于 Mac、Windows 和 Linux 的 1.7 MB API 客户端。导入 Postman 和 Bruno 集合。无需账号。用 Blood 编写。",
+ "recompdev/tequila": "Tequila — 适用于Windows的视觉一致性和稳定性启动器（NVIDIA RTX）— 旗舰级光线追踪、精细着色器、流畅帧速率和自定义桌面启动器。",
+ "EL4CTEO/blender-skills": "赞助星标 EL4CTEO / blender-skills Professional Blender 5.3 工作流程，作为 Claude Code、Codex、Gemini CLI、Copilot 和 Cursor 的代理技能：建模、UV、PBR、烘焙……",
+ "shinyobjectz/raea": "Render Anything引擎：告诉您的AI要制作什么。使用 TypeScript、Solid 和 Three.js 创建视频、动态图形、3D 和游戏，在您自己的 GPU 上渲染。支持 macOS、Linux 和 Windows。",
+ "R44VC0RP/bleed": "一款浏览器中的设计工具。在一个画布上进行布局、照片编辑、实时着色器和代码编写，适用于人类和智能体。免费，无需账号。",
+ "infiniflow/ragflow": "RAGFlow 是一个原生于代理的数据库：一个检索增强生成 (RAG) 引擎，已发展成为上下文基础设施。",
+ "elsyegvirre/Priv-esc-auditor": "Windows 本地权限提升（LPE）审计工具和自动修复工具，可检测并修补未加引号的服务路径和不安全的服务权限。",
+ "rileycx/better-microcopy": "一项用于帮助编码代理编写更清晰的按钮标签、对话框和错误消息的技能。",
+ "elsyegvirre/TokenPulse": "用于 AI API 和本地代理的系统托盘紧急停止开关和实时成本跟踪器。阻止失控的脚本耗尽您的钱包。",
+ "elsyegvirre/ClipBrain": "由人工智能驱动的剪贴板管理器，100% 本地运行。使用一个热键即可纠正语法、提取数据、翻译和格式化文本。"
 }
