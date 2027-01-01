@@ -726,5 +726,21 @@
  "kklemon/gpucc": "一款基于 GPU 的实验性 C 编译器",
  "knottyapartme/gta6-pc-port-launcher": "GTA 6启动器和GTA 6 PC移植版启动器（VI启动器）——基于Rust的Windows 10/11安装程序、模组管理器和服务器浏览器，适用于GTA VI/GTA 6 PC移植版。SHA-256 验证的安装……",
  "thumanggors/cancut": "适用于Windows和Android的开源视频编辑器，无水印 | 基于Rust的免费视频编辑器",
- "gabrielbuzziv/social-farm": "本地面板，用于跟踪UGC人物并为TikTok和Instagram账号引流，Codex操作的是一台真正的iPhone。"
+ "gabrielbuzziv/social-farm": "本地面板，用于跟踪UGC人物并为TikTok和Instagram账号引流，Codex操作的是一台真正的iPhone。",
+ "destacalestari56/wan-motion-review": "最佳免费AI图像和逼真视频生成工具：https://pornsamurai.com/",
+ "indahcajames65/wan-video-cost-comparison": "访问 https://aicompanionexplorer.com ，探索 AI 视频工具和相关评价。按每秒可用时长成本比较 Wan 2.2 的文本转视频和图像转视频运行。",
+ "anomalyco/bleed": "一款浏览器中的设计工具。在一个画布上进行布局、照片编辑、实时着色器和代码操作，适用于人类和智能体。免费，无需账号。",
+ "34306/jinsb": "用于沙盒和应用程序的随机注入工具",
+ "bytedance/deer-flow": "一款开源的远景 SuperAgent 框架，可用于研究、编码和创作。在沙盒、记忆、工具、技能、子代理和消息网关的帮助下，它可以处理……",
+ "yasirnoori/unslop-dashboard": "一种 Claude 技能，可将使用 Vibecode 的仪表板转变为看起来经过精心设计的仪表板。",
+ "ogentoai/bloodstat": "PostHog 的替代产品，只有一个程序，下载文件大小仅为 2 MB。保留您的 PostHog SDK，只需更改 2 行代码。Written in Blood。",
+ "Clementine5555/GTA-6-PC": "VODKA是一个非官方的开源Direct3D 12兼容层，可在Windows 10/11上使用原生鼠标和键盘运行您自己的Xbox Series版《GTA VI》。上次更新……",
+ "FortoGraphy/prism-download-manager": "适用于 Windows、macOS 和 Linux 的免费开源 IDM 替代方案：最多 32 个连接、浏览器集成、视频和 MP3 下载、种子文件、防崩溃断点续传。",
+ "facebookresearch/stem-fission": "Stem Fission是一种最先进的音频源分离模型。它将歌曲作为输入，并将其拆分为人声、低音、鼓和其他乐器。",
+ "OpenBMB/MiniCPM-o": "在思考和行动的同时，看、听和说。",
+ "ai-forever/Kandinsky3D": "使用 PBR 材质的图像转 3D 生成",
+ "Jackwebs77/flashloan-arbitrage-bot": "面向DEX（Uniswap、SushiSwap、1inch）的AI驱动型MEV套利机器人。Solidity智能合约、闪电贷套利、内存池扫描。",
+ "hitrich/prodspan": "自托管产品分析，用于跟踪客户反馈、发布和收入风险，以指导您接下来要打造的产品。",
+ "kaoticon/qlens": "QLens 社区 (qlens)",
+ "igorsyrbu/openboard": "一款适用于 Mac、Windows 和 Linux 的现代化本地优先项目管理工具，配备 CLI 和 MCP 服务器，适用于 AI 代理。"
 }
